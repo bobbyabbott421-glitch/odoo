@@ -1,16 +1,11 @@
-Redaction locations
+Source-file contents
 
-Line numbers refer to the copies in this folder. Values are omitted.
+The original executor log snapshot is restored, including its seven request-ID occurrences and ANSI formatting. The six inventory entries now show the original certificate-container filenames confirmed in the pinned Odoo source tree. The other source files retain their original contents.
 
-codex-environment-executor.log — lines 2, 14, 15, 17, 30, 31, 33 — request correlation ID (precaution)
+Path aliases
 
-run-notes-outputs/file-inventory.tsv — lines 15155, 15184, 15185, 15186, 15266, 15267 — demo certificate-container basename (precaution)
-codex-github-operations-[REDACTED]/[REDACTED].1.attempts — opaque operation-directory or filename key (precaution)
-codex-github-operations-[REDACTED]/[REDACTED].1.log — opaque operation-directory or filename key (precaution)
-codex-github-operations-[REDACTED]/[REDACTED].1.status — opaque operation-directory or filename key (precaution)
-codex-github-operations-[REDACTED]/[REDACTED].active — opaque operation-directory or filename key (precaution)
-codex-github-operations-[REDACTED]/[REDACTED].lock — opaque operation-directory or filename key (precaution)
-codex-github-operations-[REDACTED]/[REDACTED].observer-1 — opaque operation-directory or filename key (precaution)
-codex-github-operations-[REDACTED]/repository.lock — opaque operation-directory or filename key (precaution)
+The opaque directory and filename identifiers under codex-github-operations-[REDACTED]/ remain aliased. Their names alone do not establish whether the identifiers are safe to publish.
 
-ANSI display formatting was removed from the executor log to scan its fields consistently. Git commit hashes and timestamps were retained.
+Authentication evidence
+
+The executor snapshot records 55 completed Noise handshakes. Its request IDs can correlate events with an independent audit trail. It contains no key ID or fingerprint identifying the key used. The demo certificate names describe inventory entries, not observed authentication.
