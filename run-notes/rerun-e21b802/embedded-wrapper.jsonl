@@ -1,0 +1,1 @@
+{"id": "odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat", "result": "pass", "line": 145, "baseline_source": "crm_baseline_embed.jsonl", "baseline_result": "pass", "native_summary": ["0 failed, 0 error(s) of 1 tests when loading database 'crm_rerun_e21b802'"]}

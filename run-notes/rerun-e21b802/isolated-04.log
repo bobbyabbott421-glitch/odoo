@@ -1,0 +1,32 @@
+2026-12-01 20:26:38,129 34235 INFO ? odoo: Odoo version 20.0
+2026-12-01 20:26:38,129 34235 INFO ? odoo: Using configuration file at /workspace/odoo-env/odoo.conf
+2026-12-01 20:26:38,129 34235 INFO ? odoo: addons paths: _NamespacePath(['/workspace/odoo/odoo/addons', '/workspace/odoo-env/data/addons/20.0', '/workspace/odoo/addons'])
+2026-12-01 20:26:38,129 34235 INFO ? odoo: database: odoo@/workspace/odoo-env/run:5432
+2026-12-01 20:26:38,530 34235 INFO ? odoo.service.server: HTTP service running on 127.0.0.1:17872
+2026-12-01 20:26:38,537 34235 INFO crm_rerun_e21b802 odoo.tests.common: Importing test framework
+2026-12-01 20:26:38,568 34235 INFO crm_rerun_e21b802 odoo.modules.loading: loading 1 modules...
+2026-12-01 20:26:38,599 34235 INFO crm_rerun_e21b802 odoo.modules.loading: 1 modules loaded in 0.03s, 0 queries (+0 extra)
+2026-12-01 20:26:38,642 34235 INFO crm_rerun_e21b802 odoo.modules.loading: loading 226 modules...
+2026-12-01 20:26:38,752 34235 WARNING crm_rerun_e21b802 odoo.addons.mail.controllers.attachment: markdown2 is not installed, markdown will not be rendered
+2026-12-01 20:26:40,044 34235 INFO crm_rerun_e21b802 odoo.modules.loading: 226 modules loaded in 1.40s, 0 queries (+0 extra)
+2026-12-01 20:26:40,384 34235 INFO crm_rerun_e21b802 odoo.modules.loading: Modules loaded.
+2026-12-01 20:26:40,588 34235 INFO crm_rerun_e21b802 odoo.registry: Registry loaded in 2.058s
+2026-12-01 20:26:40,588 34235 INFO crm_rerun_e21b802 odoo.service.server: Starting post tests
+2026-12-01 20:26:40,684 34235 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_assets: Starting TestAssetsGenerateTime.test_assets_generate_time ...
+2026-12-01 20:26:40,973 34235 INFO crm_rerun_e21b802 odoo.models.unlink: User #1 deleted ir.attachment records with IDs: [10015, 4004, 4003, 4002, 4001, 4000, 3999, 3998, 3996, 3995, 3994, 3993, 3992, 3991, 3990, 3989, 3988, 3987, 3986, 3985, 3984, 3983, 3982, 3981, 3980, 3979, 3978, 3977, 3976, 3975, 3974, 3973, 3972, 3971, 3970, 3969, 3968, 3967, 3966, 3965, 3964, 3963, 3962, 3961, 3960, 3959, 3958, 3957, 3956, 3955, 3954, 3953, 3952, 3951, 3950, 3949, 3948, 3947, 3946, 3945, 3944, 3943, 3942, 3941, 3940, 3939, 3938, 3937, 3936, 3935, 3934, 3933, 3932, 3931, 3930, 3929, 3928, 3927, 3926, 3925, 3924, 3923, 3922, 3921, 3920, 3919, 3918, 3917, 3916, 3915, 3914, 3913, 3912, 3911, 3910, 3909, 3908, 3907, 3906]
+2026-12-01 20:26:45,936 34235 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_assets: ======================================================================
+2026-12-01 20:26:45,936 34235 ERROR crm_rerun_e21b802 odoo.addons.web.tests.test_assets: FAIL: TestAssetsGenerateTime.test_assets_generate_time
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_assets.py", line 97, in test_assets_generate_time
+    self.assertLess(duration, threshold, "Bundle %r took more than %s sec" % (bundle, threshold))
+AssertionError: 2.139357089996338 not less than 2 : Bundle 'web.assets_web_dark.css' took more than 2 sec
+
+2026-12-01 20:26:45,953 34235 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_attachment: filestore gc 80 checked, 7 removed
+2026-12-01 20:26:45,954 34235 INFO crm_rerun_e21b802 odoo.service.server: 1 post-tests in 5.37s, 164 queries
+2026-12-01 20:26:45,954 34235 INFO crm_rerun_e21b802 odoo.tests.stats: web: 3 tests 5.27s 164 queries
+2026-12-01 20:26:45,954 34235 ERROR crm_rerun_e21b802 odoo.tests.result: 1 failed, 0 error(s) of 1 tests when loading database 'crm_rerun_e21b802'
+2026-12-01 20:26:45,954 34235 INFO crm_rerun_e21b802 odoo.service.server.ThreadedServer: Failed: odoo.addons.web.tests.test_assets.TestAssetsGenerateTime.test_assets_generate_time - 2.139357089996338 not less than 2 : Bundle [...]
+2026-12-01 20:26:45,955 34235 INFO crm_rerun_e21b802 odoo.service.server.ThreadedServer: Initiating shutdown
+2026-12-01 20:26:45,955 34235 INFO crm_rerun_e21b802 odoo.service.server.ThreadedServer: Hit CTRL-C again or send a second signal to force the shutdown.
+2026-12-01 20:26:45,955 34235 INFO crm_rerun_e21b802 odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-12-01 20:26:46,056 34235 INFO crm_rerun_e21b802 odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 1 connections 

@@ -1,0 +1,198 @@
+{"id": "@hoot/core/expect/makeExpect passing, without a test", "result": "pass", "line": 19004, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/makeExpect failing, without a test", "result": "pass", "line": 19006, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/makeExpect with a test", "result": "pass", "line": 19007, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/makeExpect with a test flagged with TODO", "result": "pass", "line": 19008, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/makeExpect with no assertions & query events", "result": "pass", "line": 19009, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/makeExpect with no assertions & no query events", "result": "pass", "line": 19011, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/makeExpect with unconsumed matchers", "result": "pass", "line": 19013, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/makeExpect with unverified steps", "result": "pass", "line": 19014, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/makeExpect retains current values", "result": "pass", "line": 19015, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/'expect' results contain the correct informations", "result": "pass", "line": 19016, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/'expect' error handling", "result": "pass", "line": 19017, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/assertions are prevented after an error", "result": "pass", "line": 19018, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/standard matchers/toBe", "result": "pass", "line": 19019, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/standard matchers/toBeCloseTo", "result": "pass", "line": 19020, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/standard matchers/toEqual", "result": "pass", "line": 19021, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/standard matchers/toMatch", "result": "pass", "line": 19022, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/standard matchers/toMatchObject", "result": "pass", "line": 19023, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/standard matchers/toThrow", "result": "pass", "line": 19024, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/standard matchers/verifyErrors", "result": "pass", "line": 19025, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/standard matchers/verifySteps", "result": "pass", "line": 19026, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/DOM matchers/toBeChecked", "result": "pass", "line": 19028, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/DOM matchers/toHaveAttribute", "result": "pass", "line": 19029, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/DOM matchers/toHaveCount", "result": "pass", "line": 19030, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/DOM matchers/toHaveProperty", "result": "pass", "line": 19031, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/DOM matchers/toHaveText", "result": "pass", "line": 19032, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/DOM matchers/toHaveInnerHTML", "result": "pass", "line": 19033, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/DOM matchers/toHaveOuterHTML", "result": "pass", "line": 19034, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/DOM matchers/toHaveStyle", "result": "pass", "line": 19035, "baseline_result": "pass"}
+{"id": "@hoot/core/expect/DOM matchers/no elements found messages", "result": "pass", "line": 19036, "baseline_result": "pass"}
+{"id": "@hoot/core/runner/can register suites", "result": "pass", "line": 19040, "baseline_result": "pass"}
+{"id": "@hoot/core/runner/can register nested suites", "result": "pass", "line": 19042, "baseline_result": "pass"}
+{"id": "@hoot/core/runner/can register tests", "result": "pass", "line": 19043, "baseline_result": "pass"}
+{"id": "@hoot/core/runner/should not have duplicate suites", "result": "pass", "line": 19044, "baseline_result": "pass"}
+{"id": "@hoot/core/runner/can refuse standalone tests", "result": "pass", "line": 19045, "baseline_result": "pass"}
+{"id": "@hoot/core/runner/can register test tags", "result": "pass", "line": 19046, "baseline_result": "pass"}
+{"id": "@hoot/core/runner/can define exclusive test tags", "result": "pass", "line": 19047, "baseline_result": "pass"}
+{"id": "@hoot/core/suite/should have a hashed id", "result": "pass", "line": 19049, "baseline_result": "pass"}
+{"id": "@hoot/core/suite/should describe its path in its name", "result": "pass", "line": 19050, "baseline_result": "pass"}
+{"id": "@hoot/core/test/should have a hashed id", "result": "pass", "line": 19052, "baseline_result": "pass"}
+{"id": "@hoot/core/test/should describe its path in its name", "result": "pass", "line": 19053, "baseline_result": "pass"}
+{"id": "@hoot/core/test/run is async and lazily formatted", "result": "pass", "line": 19054, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/formatXml", "result": "pass", "line": 19057, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/getActiveElement", "result": "pass", "line": 19058, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/getActiveElement: shadow dom", "result": "pass", "line": 19059, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/getFocusableElements", "result": "pass", "line": 19060, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/getNextFocusableElement", "result": "pass", "line": 19061, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/getParentFrame", "result": "pass", "line": 19062, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/getPreviousFocusableElement", "result": "pass", "line": 19063, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/isEditable", "result": "pass", "line": 19064, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/isFocusable", "result": "pass", "line": 19065, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/isInDom", "result": "pass", "line": 19066, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/isDisplayed", "result": "pass", "line": 19067, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/isVisible", "result": "pass", "line": 19068, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/matchMedia", "result": "pass", "line": 19069, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/waitFor: already in fixture", "result": "pass", "line": 19070, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/waitFor: rejects", "result": "pass", "line": 19071, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/waitFor: add new element", "result": "pass", "line": 19072, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/waitForNone: DOM empty", "result": "pass", "line": 19073, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/waitForNone: rejects", "result": "pass", "line": 19074, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/waitForNone: delete elements", "result": "pass", "line": 19075, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/native selectors", "result": "pass", "line": 19076, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/custom pseudo-classes", "result": "pass", "line": 19077, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/query options", "result": "pass", "line": 19078, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/advanced use cases", "result": "pass", "line": 19079, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/comma-separated long selector: no match", "result": "pass", "line": 19080, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/comma-separated long selector: match first", "result": "pass", "line": 19081, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/comma-separated long selector: match second", "result": "pass", "line": 19082, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/comma-separated :contains", "result": "pass", "line": 19083, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/:contains with line return", "result": "pass", "line": 19084, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/:has(...):first", "result": "pass", "line": 19085, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/:eq", "result": "pass", "line": 19086, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/:empty", "result": "pass", "line": 19087, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/regular :contains", "result": "pass", "line": 19088, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/other regular :contains", "result": "pass", "line": 19089, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/:iframe", "result": "pass", "line": 19090, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/:contains with brackets", "result": "pass", "line": 19091, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/:eq in the middle of a selector", "result": "pass", "line": 19092, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/combinator +", "result": "pass", "line": 19093, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/multiple + combinators", "result": "pass", "line": 19094, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/:last", "result": "pass", "line": 19095, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/select :contains & :value", "result": "pass", "line": 19096, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/invalid selectors", "result": "pass", "line": 19097, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/queryAllRects", "result": "pass", "line": 19098, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/queryAllTexts", "result": "pass", "line": 19099, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/queryOne", "result": "pass", "line": 19100, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/queryRect", "result": "pass", "line": 19101, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/queryRect with trimPadding", "result": "pass", "line": 19102, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/dom/query/not found messages", "result": "pass", "line": 19103, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/clear", "result": "pass", "line": 19106, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/clear: email", "result": "pass", "line": 19107, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/clear: number", "result": "pass", "line": 19108, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/clear: files", "result": "pass", "line": 19109, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/click", "result": "pass", "line": 19110, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/dblclick", "result": "pass", "line": 19111, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/triple click", "result": "pass", "line": 19112, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/auxclick", "result": "pass", "line": 19113, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/click on disabled element", "result": "pass", "line": 19114, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/click on element allowing or disallowing pointer events", "result": "pass", "line": 19115, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/click on inert element", "result": "pass", "line": 19116, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/click on common parent", "result": "pass", "line": 19117, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/click can be dispatched with pointer events prevented", "result": "pass", "line": 19118, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/click on touch: slow listener does not suppress the click", "result": "pass", "line": 19119, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/click on touch: a held pointer suppresses the click", "result": "pass", "line": 19120, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/click on touch: a held drag suppresses the click on drop", "result": "pass", "line": 19121, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/click: iframe", "result": "pass", "line": 19122, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/drag & drop: draggable items", "result": "pass", "line": 19123, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/drag & drop: draggable items with files", "result": "pass", "line": 19124, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/drag & drop: draggable items with dataTransfer items", "result": "pass", "line": 19125, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/drag & drop: non-draggable items", "result": "pass", "line": 19126, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/drag & drop: touch environment", "result": "pass", "line": 19127, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/fill: text", "result": "pass", "line": 19128, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/fill: text with previous value", "result": "pass", "line": 19129, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/fill: number", "result": "pass", "line": 19130, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/fill: email", "result": "pass", "line": 19131, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/edit on empty value", "result": "pass", "line": 19132, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/edit on existing value", "result": "pass", "line": 19133, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/edit with dirty value and blur", "result": "pass", "line": 19134, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/edit with dirty value and confirm with enter", "result": "pass", "line": 19135, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/edit: iframe", "result": "pass", "line": 19136, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/setInputFiles: single file", "result": "pass", "line": 19137, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/setInputFiles: multiple files", "result": "pass", "line": 19138, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/setInputFiles: hidden input with label", "result": "pass", "line": 19139, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/setInputFiles: hidden input with programmatic click", "result": "pass", "line": 19140, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/setInputFiles: shadow root", "result": "pass", "line": 19141, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/setInputRange: basic case and events", "result": "pass", "line": 19142, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/setInputRange: out of min and max values", "result": "pass", "line": 19143, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/hover", "result": "pass", "line": 19144, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/leave", "result": "pass", "line": 19145, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/keyDown", "result": "pass", "line": 19146, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/multiple keyDown should be flagged as repeated", "result": "pass", "line": 19147, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/pointerDown", "result": "pass", "line": 19148, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/press key on text input", "result": "pass", "line": 19149, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/press key on number input", "result": "pass", "line": 19150, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/press arrow keys on input", "result": "pass", "line": 19151, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/insert character updates selection", "result": "pass", "line": 19152, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/press 'Enter' on form input", "result": "pass", "line": 19153, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/press 'Enter' on form button", "result": "pass", "line": 19154, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/press 'Enter' on form submit button", "result": "pass", "line": 19155, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/form submissions are redirected to mocked fetch", "result": "pass", "line": 19156, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/press 'Space' on checkbox input", "result": "pass", "line": 19157, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/press 'Backspace' on number input", "result": "pass", "line": 19158, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/press 'Enter' on textarea", "result": "pass", "line": 19159, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/special keys modifiers: Windows", "result": "pass", "line": 19160, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/special keys modifiers: Mac", "result": "pass", "line": 19161, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/compose shift, alt and control and a key", "result": "pass", "line": 19162, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/scroll", "result": "pass", "line": 19163, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/resize", "result": "pass", "line": 19164, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/select", "result": "pass", "line": 19165, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/can trigger synthetic event handlers", "result": "pass", "line": 19166, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/events/synthetic event handlers are not cleaned up between tests", "result": "pass", "line": 19167, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/time/advanceTime", "result": "pass", "line": 19169, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/time/tick", "result": "pass", "line": 19170, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/time/runAllTimers", "result": "pass", "line": 19171, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/time/waitUntil: already true", "result": "pass", "line": 19172, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/time/waitUntil: rejects", "result": "pass", "line": 19173, "baseline_result": "pass"}
+{"id": "@hoot/hoot-dom/time/waitUntil: lazy", "result": "pass", "line": 19174, "baseline_result": "pass"}
+{"id": "@hoot/hoot_utils/deepCopy", "result": "pass", "line": 19177, "baseline_result": "pass"}
+{"id": "@hoot/hoot_utils/deepEqual", "result": "pass", "line": 19178, "baseline_result": "pass"}
+{"id": "@hoot/hoot_utils/formatHumanReadable", "result": "pass", "line": 19179, "baseline_result": "pass"}
+{"id": "@hoot/hoot_utils/formatTechnical", "result": "pass", "line": 19180, "baseline_result": "pass"}
+{"id": "@hoot/hoot_utils/generateHash", "result": "pass", "line": 19181, "baseline_result": "pass"}
+{"id": "@hoot/hoot_utils/isInstanceOf", "result": "pass", "line": 19182, "baseline_result": "pass"}
+{"id": "@hoot/hoot_utils/isIterable", "result": "pass", "line": 19183, "baseline_result": "pass"}
+{"id": "@hoot/hoot_utils/levenshtein", "result": "pass", "line": 19184, "baseline_result": "pass"}
+{"id": "@hoot/hoot_utils/parseQuery & lookup", "result": "pass", "line": 19185, "baseline_result": "pass"}
+{"id": "@hoot/hoot_utils/match", "result": "pass", "line": 19186, "baseline_result": "pass"}
+{"id": "@hoot/hoot_utils/title", "result": "pass", "line": 19187, "baseline_result": "pass"}
+{"id": "@hoot/hoot_utils/toExplicitString", "result": "pass", "line": 19188, "baseline_result": "pass"}
+{"id": "@hoot/mock/navigator/clipboard/read/write calls are resolved immediatly", "result": "pass", "line": 19190, "baseline_result": "pass"}
+{"id": "@hoot/mock/navigator/maxTouchPoints", "result": "pass", "line": 19192, "baseline_result": "pass"}
+{"id": "@hoot/mock/navigator/sendBeacon", "result": "pass", "line": 19193, "baseline_result": "pass"}
+{"id": "@hoot/mock/navigator/vibrate", "result": "pass", "line": 19194, "baseline_result": "pass"}
+{"id": "@hoot/mock/network/setup network values", "result": "pass", "line": 19196, "baseline_result": "pass"}
+{"id": "@hoot/mock/network/values are reset between test", "result": "pass", "line": 19197, "baseline_result": "pass"}
+{"id": "@hoot/mock/network/fetch with internal URLs works without mocking fetch", "result": "pass", "line": 19198, "baseline_result": "pass"}
+{"id": "@hoot/mock/network/fetch with internal URLs should return default value", "result": "pass", "line": 19199, "baseline_result": "pass"}
+{"id": "@hoot/mock/network/fetch JSON with blob URLs", "result": "pass", "line": 19200, "baseline_result": "pass"}
+{"id": "@hoot/mock/network/fetch with mocked blob URLs", "result": "pass", "line": 19201, "baseline_result": "pass"}
+{"id": "@hoot/mock/network/mock response with nested blobs", "result": "pass", "line": 19202, "baseline_result": "pass"}
+{"id": "@hoot/mock/network/mock responses: array buffer", "result": "pass", "line": 19203, "baseline_result": "pass"}
+{"id": "@hoot/mock/network/mock responses: blob", "result": "pass", "line": 19204, "baseline_result": "pass"}
+{"id": "@hoot/mock/network/mock responses: bytes", "result": "pass", "line": 19205, "baseline_result": "pass"}
+{"id": "@hoot/mock/network/mock responses: formData", "result": "pass", "line": 19206, "baseline_result": "pass"}
+{"id": "@hoot/mock/network/mock responses: json", "result": "pass", "line": 19207, "baseline_result": "pass"}
+{"id": "@hoot/mock/network/mock responses: text", "result": "pass", "line": 19208, "baseline_result": "pass"}
+{"id": "@hoot/mock/network/mock responses: stream", "result": "pass", "line": 19209, "baseline_result": "pass"}
+{"id": "@hoot/mock/network/mock responses: error handling after reading body", "result": "pass", "line": 19210, "baseline_result": "pass"}
+{"id": "@hoot/mock/window/elementFromPoint and elementsFromPoint should be mocked", "result": "pass", "line": 19212, "baseline_result": "pass"}
+{"id": "@hoot/mock/window/event listeners are properly removed: setup", "result": "pass", "line": 19213, "baseline_result": "pass"}
+{"id": "@hoot/mock/window/event listeners are properly removed: check", "result": "pass", "line": 19214, "baseline_result": "pass"}
+{"id": "@hoot/ui/hoot_technical_value/technical value with primitive values", "result": "pass", "line": 19217, "baseline_result": "pass"}
+{"id": "@hoot/ui/hoot_technical_value/technical value with objects", "result": "pass", "line": 19218, "baseline_result": "pass"}
+{"id": "@hoot/ui/hoot_technical_value/technical value with special cases", "result": "pass", "line": 19220, "baseline_result": "pass"}
+{"id": "@hoot/ui/hoot_technical_value/evaluation of unsafe value does not crash", "result": "pass", "line": 19221, "baseline_result": "pass"}
+{"id": "@hoot/ui/hoot_test_result/test results: toBe and basic interactions", "result": "pass", "line": 19223, "baseline_result": "pass"}
+{"id": "@hoot/ui/hoot_test_result/test results: toEqual", "result": "pass", "line": 19224, "baseline_result": "pass"}
+{"id": "@hoot/ui/hoot_test_result/test results: toHaveCount", "result": "pass", "line": 19225, "baseline_result": "pass"}
+{"id": "@hoot/ui/hoot_test_result/multiple test results: toHaveText", "result": "pass", "line": 19226, "baseline_result": "pass"}

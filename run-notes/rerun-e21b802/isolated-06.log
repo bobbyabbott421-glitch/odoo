@@ -1,0 +1,82 @@
+2026-12-01 20:26:59,406 34408 INFO ? odoo: Odoo version 20.0
+2026-12-01 20:26:59,406 34408 INFO ? odoo: Using configuration file at /workspace/odoo-env/odoo.conf
+2026-12-01 20:26:59,406 34408 INFO ? odoo: addons paths: _NamespacePath(['/workspace/odoo/odoo/addons', '/workspace/odoo-env/data/addons/20.0', '/workspace/odoo/addons'])
+2026-12-01 20:26:59,406 34408 INFO ? odoo: database: odoo@/workspace/odoo-env/run:5432
+2026-12-01 20:26:59,842 34408 INFO ? odoo.service.server: HTTP service running on 127.0.0.1:17872
+2026-12-01 20:26:59,851 34408 INFO crm_rerun_e21b802 odoo.tests.common: Importing test framework
+2026-12-01 20:26:59,885 34408 INFO crm_rerun_e21b802 odoo.modules.loading: loading 1 modules...
+2026-12-01 20:26:59,924 34408 INFO crm_rerun_e21b802 odoo.modules.loading: 1 modules loaded in 0.04s, 0 queries (+0 extra)
+2026-12-01 20:26:59,971 34408 INFO crm_rerun_e21b802 odoo.modules.loading: loading 226 modules...
+2026-12-01 20:27:00,170 34408 WARNING crm_rerun_e21b802 odoo.addons.mail.controllers.attachment: markdown2 is not installed, markdown will not be rendered
+2026-12-01 20:27:01,722 34408 INFO crm_rerun_e21b802 odoo.modules.loading: 226 modules loaded in 1.75s, 0 queries (+0 extra)
+2026-12-01 20:27:02,088 34408 INFO crm_rerun_e21b802 odoo.modules.loading: Modules loaded.
+2026-12-01 20:27:02,272 34408 INFO crm_rerun_e21b802 odoo.registry: Registry loaded in 2.429s
+2026-12-01 20:27:02,273 34408 INFO crm_rerun_e21b802 odoo.service.server: Starting post tests
+2026-12-01 20:27:02,376 34408 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: Pregenerating assets bundles
+2026-12-01 20:27:04,294 34408 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: JS Assets bundles generated in 1.505786657333374 seconds
+2026-12-01 20:27:04,296 34408 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: Binary Assets bundles generated in 0.001665353775024414 seconds
+2026-12-01 20:27:04,781 34408 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: CSS Assets bundles generated in 0.48465418815612793 seconds
+2026-12-01 20:27:04,832 34408 INFO crm_rerun_e21b802 odoo.tests.suite: Auto retry disabled for test_unit_mobile (odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile)
+2026-12-01 20:27:04,833 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js: Starting MobileWebSuite.test_unit_mobile ...
+2026-12-01 20:27:05,295 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Chrome pid: 34414
+2026-12-01 20:27:05,295 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Chrome headless temporary user profile dir: /tmp/tmpdnbeh4v0_chrome_odoo
+2026-12-01 20:27:05,295 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Issuing json command http://127.0.0.1:40229/json/version
+2026-12-01 20:27:05,298 34408 INFO crm_rerun_e21b802 odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:40229', path='/json/version', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-12-01 20:27:05,342 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Browser version: Chrome/156.0.8078.79
+2026-12-01 20:27:05,342 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Issuing json command http://127.0.0.1:40229/json
+2026-12-01 20:27:05,347 34408 INFO crm_rerun_e21b802 odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:40229', path='/json', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-12-01 20:27:05,367 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Websocket url found: ws://127.0.0.1:40229/devtools/page/F7792B35772ED3FAC1DF7850C23AA5A2
+2026-12-01 20:27:05,388 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Enable chrome headless console log notification
+2026-12-01 20:27:05,406 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Chrome headless enable page notifications
+2026-12-01 20:27:05,498 34408 INFO crm_rerun_e21b802 odoo.addons.base.models.res_users: Login successful for login:admin from n/a
+2026-12-01 20:27:05,517 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Setting session cookie in browser
+2026-12-01 20:27:05,519 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Open "http://127.0.0.1:17872/web/tests?&headless&loglevel=2&preset=mobile&tag=-headless&timeout=15000&id=c1b76482" in browser
+2026-12-01 20:27:05,519 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Navigating to: "http://127.0.0.1:17872/web/tests?&headless&loglevel=2&preset=mobile&tag=-headless&timeout=15000&id=c1b76482"
+2026-12-01 20:27:05,534 34408 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_http: Generating routing map for key 1
+2026-12-01 20:27:05,708 34408 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 nSj2-p4v - [01/Dec/2026 20:27:05] "GET /web/tests?&headless&loglevel=2&preset=mobile&tag=-headless&timeout=15000&id=c1b76482 HTTP/1.1" 200 2146 15 0.008 0.178 ro
+2026-12-01 20:27:05,712 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Navigation result: {'frameId': 'F7792B35772ED3FAC1DF7850C23AA5A2', 'loaderId': '29565F23866A0B5F1B6CA8F5110744C4', 'isDownload': False}
+2026-12-01 20:27:05,712 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Waiting for frame 'F7792B35772ED3FAC1DF7850C23AA5A2' to stop loading
+2026-12-01 20:27:05,759 34408 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 nSj2-p4v - [01/Dec/2026 20:27:05] "GET /web/assets/329bbc5/web.assets_unit_tests.min.css HTTP/1.1" 200 255046 2 0.001 0.008 ro
+2026-12-01 20:27:05,766 34408 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 nSj2-p4v - [01/Dec/2026 20:27:05] "GET /web/assets/d11ae21/web.assets_unit_tests_setup.min.css HTTP/1.1" 200 1425435 2 0.001 0.235 ro
+2026-12-01 20:27:05,934 34408 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 nSj2-p4v - [01/Dec/2026 20:27:05] "GET /web/assets/0e21533/web.assets_unit_tests_setup.min.js HTTP/1.1" 200 10670948 2 0.002 0.181 ro
+2026-12-01 20:27:06,128 34408 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 nSj2-p4v - [01/Dec/2026 20:27:05] "GET /web/assets/927e3f1/web.assets_unit_tests.min.js HTTP/1.1" 200 20812429 2 0.006 0.334 ro
+2026-12-01 20:27:06,161 34408 INFO crm_rerun_e21b802 odoo.tests.common: External chrome request during tests: Return empty file for https://fonts.googleapis.com/css?family=Roboto:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap&subset=latin,latin-ext,vietnamese
+2026-12-01 20:27:06,162 34408 INFO crm_rerun_e21b802 odoo.tests.common: External chrome request during tests: Return empty file for https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,500,500i,600,600i,700,700i,800,800i&display=swap&subset=latin,latin-ext,vietnamese
+2026-12-01 20:27:06,162 34408 INFO crm_rerun_e21b802 odoo.tests.common: External chrome request during tests: Return empty file for https://fonts.googleapis.com/css?family=Source+Sans+Pro:200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap&subset=latin,latin-ext,vietnamese
+2026-12-01 20:27:06,162 34408 INFO crm_rerun_e21b802 odoo.tests.common: External chrome request during tests: Return empty file for https://fonts.googleapis.com/css?family=Raleway:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap&subset=latin,latin-ext,vietnamese
+2026-12-01 20:27:06,163 34408 INFO crm_rerun_e21b802 odoo.tests.common: External chrome request during tests: Return empty file for https://fonts.googleapis.com/css?family=Noto+Serif:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap&subset=latin,latin-ext,vietnamese
+2026-12-01 20:27:06,164 34408 INFO crm_rerun_e21b802 odoo.tests.common: External chrome request during tests: Return empty file for https://fonts.googleapis.com/css?family=Arvo:400,400i,700,700i&display=swap&subset=latin,latin-ext,vietnamese
+2026-12-01 20:27:06,165 34408 INFO crm_rerun_e21b802 odoo.tests.common: External chrome request during tests: Return empty file for https://fonts.googleapis.com/css?family=Inter+Tight:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap&subset=latin,latin-ext,vietnamese
+2026-12-01 20:27:06,165 34408 INFO crm_rerun_e21b802 odoo.tests.common: External chrome request during tests: Return empty file for https://fonts.googleapis.com/css?family=Inter:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap&subset=latin,latin-ext,vietnamese
+2026-12-01 20:27:07,562 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Evaluate ready code "document.readyState === 'complete'"
+2026-12-01 20:27:07,781 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile.browser: [HOOT] Configuration (click to expand)
+2026-12-01 20:27:07,782 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile.browser: Object(bail=0, debug='', debugTest=false, events=3, fps=60, fun=false, headless=true, loglevel=2, manual=false, networkDelay='0', notrycatch=false, order='fifo', preset='mobile', random=0, showdetail='first-fail', timeout=15000, filter='', id='[c1b76482]', tag='[-headless]')
+2026-12-01 20:27:07,782 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile.browser: console.groupEnd
+2026-12-01 20:27:07,783 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile.browser: [HOOT] Starting test suites
+2026-12-01 20:27:07,787 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Evaluate test code ""
+2026-12-01 20:27:07,791 34408 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 nSj2-p4v - [01/Dec/2026 20:27:07] "GET /web/bundle/web.fullcalendar_lib HTTP/1.1" 200 78 0 0 0.003 ro
+2026-12-01 20:27:07,795 34408 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 nSj2-p4v - [01/Dec/2026 20:27:07] "GET /web/static/img/favicon.ico HTTP/1.1" 200 1150 0 0 0.002 -
+2026-12-01 20:27:07,811 34408 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 nSj2-p4v - [01/Dec/2026 20:27:07] "GET /web/assets/debd450/web.fullcalendar_lib.min.js HTTP/1.1" 200 451450 2 0.001 0.01 ro
+2026-12-01 20:27:07,826 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile.browser: [HOOT] Running test "@web/views/calendar/calendar_view/calendar should show date information on header"
+2026-12-01 20:27:08,276 34408 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 nSj2-p4v - [01/Dec/2026 20:27:08] "GET /web/assets/357f262/web.material_symbols_outlined.min.woff2 HTTP/1.1" 200 38596 2 0.001 0.005 ro
+2026-12-01 20:27:15,452 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile.browser: [HOOT] "@web/views/calendar/calendar_view" ended (passed: 1 / time: 7625 ms)
+2026-12-01 20:27:15,691 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile.browser: [MEMINFO] @web/views/calendar/calendar_view (after GC) - used: 76375066 - total: 169707470 - limit: 4395630592 - tests: 1
+2026-12-01 20:27:15,745 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile.browser: [MEMINFO] tests done (after GC) - used: 76062417 - total: 154502973 - limit: 4395630592
+2026-12-01 20:27:15,746 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile.browser: [HOOT] "@web" ended (passed: 1 / time: 7625 ms)
+2026-12-01 20:27:15,746 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile.browser: [HOOT] Passed 1 tests (6 assertions, total time: 00:00:07)
+2026-12-01 20:27:15,746 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile.browser: [HOOT] Test suite succeeded
+2026-12-01 20:27:15,868 34408 INFO crm_rerun_e21b802 odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-12-01 20:27:15,869 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile.browser: heap 42648824 (allocated 43606016)
+2026-12-01 20:27:15,971 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Closing chrome headless with pid 34414
+2026-12-01 20:27:15,972 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Closing websocket connection
+2026-12-01 20:27:15,977 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Terminating chrome headless with pid 34414
+2026-12-01 20:27:16,397 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Chrome Log in: /tmp/rerun-e21b802-tools/screenshots/crm_rerun_e21b802/chrome_logs/chrome_log_20261201_202716_395035_test_unit_mobile.txt
+2026-12-01 20:27:16,398 34408 INFO crm_rerun_e21b802 odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile: Removing chrome user profile "/tmp/tmpdnbeh4v0_chrome_odoo"
+2026-12-01 20:27:16,422 34408 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_attachment: filestore gc 0 checked, 0 removed
+2026-12-01 20:27:16,424 34408 INFO crm_rerun_e21b802 odoo.service.server: 1 post-tests in 14.15s, 600 queries
+2026-12-01 20:27:16,424 34408 INFO crm_rerun_e21b802 odoo.tests.stats: web: 3 tests 11.64s 45 queries
+2026-12-01 20:27:16,424 34408 INFO crm_rerun_e21b802 odoo.tests.result: 0 failed, 0 error(s) of 1 tests when loading database 'crm_rerun_e21b802'
+2026-12-01 20:27:16,424 34408 INFO crm_rerun_e21b802 odoo.service.server.ThreadedServer: Initiating shutdown
+2026-12-01 20:27:16,424 34408 INFO crm_rerun_e21b802 odoo.service.server.ThreadedServer: Hit CTRL-C again or send a second signal to force the shutdown.
+2026-12-01 20:27:16,425 34408 INFO crm_rerun_e21b802 odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-12-01 20:27:16,526 34408 INFO crm_rerun_e21b802 odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 1 connections 

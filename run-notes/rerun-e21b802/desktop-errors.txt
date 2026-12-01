@@ -1,0 +1,119 @@
+@web/core/utils/timing/throttleForAnimationScrollEvent/scroll loses target  [desktop.log:2169]
+[HOOT] Test "@web/core/utils/timing/throttleForAnimationScrollEvent/scroll loses target" failed:
+
+Failed assertions:
+
+2. [verifySteps] expected the following steps
+> Expected: [
+  "before scroll",
+  "after scroll",
+]
+> Received: [
+  "before scroll",
+  "throttled function called with DIV in event, but DIV in parameter",
+  "after scroll",
+]
+
+3. [verifySteps] expected the following steps
+> Expected: [
+  "throttled function called with null in event, but DIV in parameter",
+]
+> Received: []
+
+@web/views/list/list_view/editable target, handle widget locks and unlocks on sort  [desktop.log:6263]
+[HOOT] Test "@web/views/list/list_view/editable target, handle widget locks and unlocks on sort" failed:
+
+Failed assertion:
+
+9. [errors] 1 unverified error(s)
+
+Error during test:
+
+test "editable target, handle widget locks and unlocks on sort" timed out after 15000 milliseconds
+
+@mail/discuss/call/call_integration/Can join a call in p2p  [desktop.log:8244]
+[HOOT] Test "@mail/discuss/call/call_integration/Can join a call in p2p" failed:
+
+Failed assertion:
+
+5. [errors] 1 unverified error(s)
+
+Error during test:
+
+test "Can join a call in p2p" timed out after 15000 milliseconds
+
+@mail/discuss/call/peer_to_peer/basic peer to peer connection  [desktop.log:8554]
+[HOOT] Test "@mail/discuss/call/peer_to_peer/basic peer to peer connection" failed:
+
+Failed assertions:
+
+1. [assertions] expected at least 1 assertion or query event, but none were run
+
+2. [errors] 1 unverified error(s)
+
+Error during test:
+
+test "basic peer to peer connection" timed out after 15000 milliseconds
+
+@mail/discuss/call/peer_to_peer/mesh peer to peer connections  [desktop.log:8571]
+[HOOT] Test "@mail/discuss/call/peer_to_peer/mesh peer to peer connections" failed:
+
+Failed assertions:
+
+1. [assertions] expected at least 1 assertion or query event, but none were run
+
+2. [errors] 1 unverified error(s)
+
+Error during test:
+
+test "mesh peer to peer connections" timed out after 15000 milliseconds
+
+@mail/discuss/call/peer_to_peer/connection recovery  [desktop.log:8588]
+[HOOT] Test "@mail/discuss/call/peer_to_peer/connection recovery" failed:
+
+Failed assertions:
+
+1. [assertions] expected at least 1 assertion or query event, but none were run
+
+2. [errors] 1 unverified error(s)
+
+Error during test:
+
+test "connection recovery" timed out after 15000 milliseconds
+
+@mail/discuss/call/peer_to_peer/can broadcast a stream and control download  [desktop.log:8605]
+[HOOT] Test "@mail/discuss/call/peer_to_peer/can broadcast a stream and control download" failed:
+
+Failed assertions:
+
+1. [assertions] expected at least 1 assertion or query event, but none were run
+
+2. [errors] 1 unverified error(s)
+
+Error during test:
+
+test "can broadcast a stream and control download" timed out after 15000 milliseconds
+
+@mail/discuss/call/peer_to_peer/can broadcast arbitrary messages (dataChannel)  [desktop.log:8622]
+[HOOT] Test "@mail/discuss/call/peer_to_peer/can broadcast arbitrary messages (dataChannel)" failed:
+
+Failed assertions:
+
+1. [assertions] expected at least 1 assertion or query event, but none were run
+
+2. [errors] 1 unverified error(s)
+
+Error during test:
+
+test "can broadcast arbitrary messages (dataChannel)" timed out after 15000 milliseconds
+
+odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop  [desktop.log:9816]
+FAIL: WebSuite.test_unit_desktop
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_js.py", line 201, in test_unit_desktop
+    self.browser_js(f'/web/tests?&headless&loglevel=2&preset=desktop&timeout=15000{filters}', "", "", login='admin', timeout=timeout, success_signal="[HOOT] Test suite succeeded", error_checker=unit_test_error_checker)
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: Some tests failed: see above for details
+Failed tests link: http://127.0.0.1:17872/web/tests?preset=desktop&id=f3105b06&id=6b89ed87&id=5d040cf5&id=498fe6db&id=a6485d4a&id=158e969d&id=b406d916&id=b27b8dfd&debugTest=true&debug=assets
+

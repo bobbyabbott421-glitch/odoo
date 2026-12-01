@@ -1,0 +1,152 @@
+{
+  "standard": {
+    "native": [
+      "22 failed, 3 error(s) of 865 tests when loading database 'crm_rerun_e21b802'"
+    ],
+    "counts": {
+      "pass": 837,
+      "fail": 22,
+      "error": 3,
+      "skip": 3
+    },
+    "delta": {
+      "baseline_pass_now_nonpass": [
+        "odoo.addons.crm.tests.test_crm_ui.TestUi.test_email_and_phone_propagation_edit_save"
+      ],
+      "baseline_fail_or_error_now_pass": [
+        "odoo.addons.mail.tests.test_mail_template.TestMailTemplateUI.test_mail_template_dynamic_field_tour"
+      ],
+      "missing": [],
+      "new": [
+        "odoo.addons.crm.tests.test_crm_offline.TestCrmOfflineRead.test_create_offline",
+        "odoo.addons.crm.tests.test_crm_offline.TestCrmOfflineRead.test_lost_create_acknowledgement",
+        "odoo.addons.crm.tests.test_crm_offline.TestCrmOfflineRead.test_offline_followup",
+        "odoo.addons.crm.tests.test_crm_offline.TestCrmOfflineRead.test_offline_form_edit",
+        "odoo.addons.crm.tests.test_crm_offline.TestCrmOfflineRead.test_pending_note_on_a_shared_device",
+        "odoo.addons.crm.tests.test_crm_offline.TestCrmOfflineRead.test_revisit_after_http_denial",
+        "odoo.addons.crm.tests.test_crm_offline.TestCrmOfflineRead.test_signed_out_device",
+        "odoo.addons.crm.tests.test_crm_offline.TestCrmOfflineRead.test_visited_lead",
+        "odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch",
+        "odoo.addons.crm.tests.test_crm_offline.TestOfflineSession.test_enrollment_survives_soft_rotation_and_ends_after_access_change",
+        "odoo.addons.crm.tests.test_offline_receipt.TestOfflineReceipt.test_repeated_create_and_edit",
+        "odoo.addons.web.tests.test_offline.TestOfflineConnection.test_disconnect_and_reconnect"
+      ]
+    },
+    "distinct_ids": 865,
+    "baseline_counts": {
+      "pass": 826,
+      "fail": 22,
+      "error": 2,
+      "skip": 3
+    }
+  },
+  "nonstandard": {
+    "native": [
+      "27 failed, 3 error(s) of 35 tests when loading database 'crm_rerun_e21b802'"
+    ],
+    "counts": {
+      "fail": 17,
+      "pass": 15,
+      "error": 3
+    },
+    "delta": {
+      "baseline_pass_now_nonpass": [],
+      "baseline_fail_or_error_now_pass": [],
+      "missing": [],
+      "new": []
+    },
+    "distinct_ids": 35,
+    "baseline_counts": {
+      "fail": 17,
+      "pass": 15,
+      "error": 3
+    }
+  },
+  "desktop": {
+    "native": [
+      "[HOOT] Failed 8 tests (8106 passed, total time: 00:22:37)"
+    ],
+    "counts": {
+      "pass": 8106,
+      "todo": 2,
+      "fail": 8
+    },
+    "delta": {
+      "baseline_pass_now_nonpass": [
+        "@web/views/list/list_view/editable target, handle widget locks and unlocks on sort"
+      ],
+      "baseline_fail_or_error_now_pass": [],
+      "missing": [],
+      "new": [
+        "@web/core/l10n/translation/a lost refresh can use an already saved language",
+        "@web/core/network/rpc/a live HTTP 401 remains an access failure when the response is HTML",
+        "@web/core/network/rpc/a live HTTP 403 remains an access failure when the response is HTML",
+        "@crm/crm_offline/offline storage follows the database, rep and active companies",
+        "@crm/crm_offline/a denied read clears stored history and ongoing snapshot writes",
+        "@crm/crm_offline/the saved order survives enrichment and an unreadable pending row",
+        "@crm/crm_offline/an online save can finish when this device is full",
+        "@crm/crm_offline/a busy sender leaves a new save queued without waiting for the network",
+        "@crm/crm_offline_access/offline enrollment explains a mismatched passphrase and leaves it editable"
+      ]
+    },
+    "distinct_ids": 8116,
+    "baseline_counts": {
+      "pass": 8098,
+      "todo": 2,
+      "fail": 7
+    }
+  },
+  "mobile": {
+    "native": [
+      "[HOOT] Failed 5 tests (4061 passed, total time: 00:10:02)"
+    ],
+    "counts": {
+      "pass": 4061,
+      "todo": 2,
+      "fail": 5
+    },
+    "delta": {
+      "baseline_pass_now_nonpass": [
+        "@web/views/calendar/calendar_view/calendar should show date information on header",
+        "@web/views/calendar/calendar_view/Scale: scale default is fetched from localStorage",
+        "@web/views/calendar/calendar_view/save selected date during view switching",
+        "@web/views/calendar/calendar_view/check if active fields are fetched in addition to field names in record data(search_read rpc)"
+      ],
+      "baseline_fail_or_error_now_pass": [],
+      "missing": [],
+      "new": [
+        "@web/core/l10n/translation/a lost refresh can use an already saved language",
+        "@crm/crm_offline/offline storage follows the database, rep and active companies",
+        "@crm/crm_offline/a denied read clears stored history and ongoing snapshot writes",
+        "@crm/crm_offline/the saved order survives enrichment and an unreadable pending row",
+        "@crm/crm_offline/an online save can finish when this device is full",
+        "@crm/crm_offline/a busy sender leaves a new save queued without waiting for the network",
+        "@crm/crm_offline_access/offline enrollment explains a mismatched passphrase and leaves it editable"
+      ]
+    },
+    "distinct_ids": 4068,
+    "baseline_counts": {
+      "pass": 4058,
+      "todo": 2,
+      "fail": 1
+    }
+  },
+  "embedded": {
+    "native": [
+      "[HOOT] Passed 44 tests (311 assertions, total time: 00:00:16)"
+    ],
+    "counts": {
+      "pass": 44
+    },
+    "delta": {
+      "baseline_pass_now_nonpass": [],
+      "baseline_fail_or_error_now_pass": [],
+      "missing": [],
+      "new": []
+    },
+    "distinct_ids": 44,
+    "baseline_counts": {
+      "pass": 44
+    }
+  }
+}

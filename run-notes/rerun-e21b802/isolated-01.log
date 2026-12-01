@@ -1,0 +1,182 @@
+2026-12-01 20:22:34,059 33421 INFO ? odoo: Odoo version 20.0
+2026-12-01 20:22:34,059 33421 INFO ? odoo: Using configuration file at /workspace/odoo-env/odoo.conf
+2026-12-01 20:22:34,059 33421 INFO ? odoo: addons paths: _NamespacePath(['/workspace/odoo/odoo/addons', '/workspace/odoo-env/data/addons/20.0', '/workspace/odoo/addons'])
+2026-12-01 20:22:34,060 33421 INFO ? odoo: database: odoo@/workspace/odoo-env/run:5432
+2026-12-01 20:22:34,465 33421 INFO ? odoo.service.server: HTTP service running on 127.0.0.1:17872
+2026-12-01 20:22:34,473 33421 INFO crm_rerun_e21b802 odoo.tests.common: Importing test framework
+2026-12-01 20:22:34,489 33421 INFO crm_rerun_e21b802 odoo.modules.loading: loading 1 modules...
+2026-12-01 20:22:34,524 33421 INFO crm_rerun_e21b802 odoo.modules.loading: 1 modules loaded in 0.03s, 0 queries (+0 extra)
+2026-12-01 20:22:34,648 33421 INFO crm_rerun_e21b802 odoo.modules.loading: loading 226 modules...
+2026-12-01 20:22:34,783 33421 WARNING crm_rerun_e21b802 odoo.addons.mail.controllers.attachment: markdown2 is not installed, markdown will not be rendered
+2026-12-01 20:22:36,044 33421 INFO crm_rerun_e21b802 odoo.modules.loading: 226 modules loaded in 1.39s, 0 queries (+0 extra)
+2026-12-01 20:22:36,449 33421 INFO crm_rerun_e21b802 odoo.modules.loading: Modules loaded.
+2026-12-01 20:22:36,644 33421 INFO crm_rerun_e21b802 odoo.registry: Registry loaded in 2.178s
+2026-12-01 20:22:36,645 33421 INFO crm_rerun_e21b802 odoo.service.server: Starting post tests
+2026-12-01 20:22:36,833 33421 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: Pregenerating assets bundles
+2026-12-01 20:22:38,624 33421 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: JS Assets bundles generated in 1.350525140762329 seconds
+2026-12-01 20:22:38,625 33421 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: Binary Assets bundles generated in 0.001210927963256836 seconds
+2026-12-01 20:22:39,234 33421 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: CSS Assets bundles generated in 0.6087546348571777 seconds
+2026-12-01 20:22:39,287 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline: Starting TestCrmOfflinePhone.test_cold_launch ...
+2026-12-01 20:22:39,610 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Chrome pid: 33439
+2026-12-01 20:22:39,610 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Chrome headless temporary user profile dir: /tmp/tmp5ffpote5_chrome_odoo
+2026-12-01 20:22:39,611 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Issuing json command http://127.0.0.1:34111/json/version
+2026-12-01 20:22:39,613 33421 INFO crm_rerun_e21b802 odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:34111', path='/json/version', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-12-01 20:22:39,690 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Browser version: Chrome/156.0.8078.79
+2026-12-01 20:22:39,690 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Issuing json command http://127.0.0.1:34111/json
+2026-12-01 20:22:39,691 33421 INFO crm_rerun_e21b802 odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:34111', path='/json', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-12-01 20:22:39,716 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Websocket url found: ws://127.0.0.1:34111/devtools/page/45C361772CF87D04D03508D359B5A68D
+2026-12-01 20:22:39,732 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Enable chrome headless console log notification
+2026-12-01 20:22:39,745 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Chrome headless enable page notifications
+2026-12-01 20:22:39,779 33421 INFO crm_rerun_e21b802 odoo.addons.base.models.res_users: Login successful for login:admin from n/a
+2026-12-01 20:22:39,799 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Setting session cookie in browser
+2026-12-01 20:22:39,807 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Navigating to: "http://127.0.0.1:36915/odoo/crm"
+2026-12-01 20:22:39,820 33421 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_http: Generating routing map for key 1
+2026-12-01 20:22:40,264 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:40] "GET /odoo/crm HTTP/1.1" 200 8221 135 0.142 0.31 rw
+2026-12-01 20:22:40,267 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Navigation result: {'frameId': '45C361772CF87D04D03508D359B5A68D', 'loaderId': '19B7CCC43D4DEA185CDE7B591C5A7276', 'isDownload': False}
+2026-12-01 20:22:40,267 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Waiting for frame '45C361772CF87D04D03508D359B5A68D' to stop loading
+2026-12-01 20:22:40,323 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:40] "GET /web/assets/865280f/web.assets_web.min.css HTTP/1.1" 200 1404132 2 0.001 0.026 ro
+2026-12-01 20:22:40,441 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:40] "GET /web/webclient/load_menus HTTP/1.1" 200 187977 26 0.035 0.109 ro
+2026-12-01 20:22:40,450 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:40] "GET /web/manifest.webmanifest HTTP/1.1" 200 1469 6 0.004 0.149 ro
+2026-12-01 20:22:40,490 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:40] "GET /web/assets/f0674d8/web.assets_tests.min.js HTTP/1.1" 200 1149374 2 0.003 0.028 ro
+2026-12-01 20:22:40,490 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:40] "GET /web/assets/ec60ef2/web.assets_web.min.js HTTP/1.1" 200 9273721 2 0.002 0.672 ro
+2026-12-01 20:22:40,515 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:40] "GET /web/assets/59d1963/web.assets_web_print.min.css HTTP/1.1" 200 1410853 2 0.001 0.011 ro
+2026-12-01 20:22:41,047 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Owl is running in 'dev' mode.
+2026-12-01 20:22:41,049 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Evaluate ready code "!!document.querySelector('.o_kanban_record')"
+2026-12-01 20:22:41,058 33421 INFO ? odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "GET /web/static/img/favicon.ico HTTP/1.1" 200 1150 0 0 0.004 -
+2026-12-01 20:22:41,091 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "GET /web/webclient/translations?hash=&lang=en_US HTTP/1.1" 200 8614 1 0.001 0.026 ro
+2026-12-01 20:22:41,111 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "GET /bus/websocket_worker_bundle?v=saas-19.5-1 HTTP/1.1" 200 23775 2 0.001 0.005 rw
+2026-12-01 20:22:41,131 33421 INFO crm_rerun_e21b802 odoo.addons.partner_autocomplete.models.res_company: Starting enrich of company My Company (San Francisco) (1)
+2026-12-01 20:22:41,170 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "POST /web/dataset/call_kw/res.company/iap_enrich_auto#res.company.iap_enrich_auto HTTP/1.1" 200 43 12 0.011 0.04 rw
+2026-12-01 20:22:41,222 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "GET /web/service-worker.js HTTP/1.1" 200 25223 0 0 0.004 ro
+2026-12-01 20:22:41,239 33421 INFO ? odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "GET /mail/static/lib/idb-keyval/idb-keyval.js HTTP/1.1" 200 2848 0 0 0.002 -
+2026-12-01 20:22:41,313 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "GET /odoo HTTP/1.1" 200 8108 31 0.018 0.044 rw
+2026-12-01 20:22:41,333 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "GET /odoo/offline HTTP/1.1" 200 16927 5 0.004 0.07 ro
+2026-12-01 20:22:41,387 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "GET /web/image/res.partner/3/avatar_128?unique=1796150167000 HTTP/1.1" 200 2836 3 0.002 0.025 ro
+2026-12-01 20:22:41,412 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "POST /web/dataset/call_kw/ir.http/lazy_session_info#ir.http.lazy_session_info HTTP/1.1" 200 270 6 0.009 0.034 rw
+2026-12-01 20:22:41,438 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "POST /web/action/load HTTP/1.1" 200 1219 15 0.012 0.057 ro
+2026-12-01 20:22:41,448 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "GET /web/assets/357f262/web.material_symbols_outlined.min.woff2 HTTP/1.1" 200 38596 2 0.001 0.05 ro
+2026-12-01 20:22:41,578 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "POST /mail/store HTTP/1.1" 200 6120 71 0.07 0.095 ro
+2026-12-01 20:22:41,583 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "GET /websocket?version=saas-19.5-1 HTTP/1.1" 503 141 0 0 0.171 rw
+2026-12-01 20:22:41,725 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "POST /web/dataset/call_kw/crm.lead/get_views#crm.lead.get_views HTTP/1.1" 200 122103 53 0.037 0.231 ro
+2026-12-01 20:22:41,751 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "POST /web/dataset/call_kw/crm.team/get_team_switcher_data#crm.team.get_team_switcher_data HTTP/1.1" 200 351 3 0.003 0.008 rw
+2026-12-01 20:22:41,787 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "POST /web/dataset/call_kw/crm.lead/read_progress_bar#crm.lead.read_progress_bar HTTP/1.1" 200 227 2 0.004 0.015 ro
+2026-12-01 20:22:41,841 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "POST /web/dataset/call_kw/crm.lead/web_read_group#crm.lead.web_read_group HTTP/1.1" 200 11159 24 0.024 0.041 ro
+2026-12-01 20:22:41,842 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "POST /web/dataset/call_kw/res.users/has_group#res.users.has_group HTTP/1.1" 200 43 0 0 0.049 ro
+2026-12-01 20:22:41,908 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:41] "POST /web/dataset/call_kw/res.users/has_group#res.users.has_group HTTP/1.1" 200 44 0 0 0.004 ro
+2026-12-01 20:22:42,119 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Navigating to: "http://127.0.0.1:36915/odoo/crm"
+2026-12-01 20:22:42,143 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:42] "GET /web/image/res.partner/13/avatar_128?unique=1796150167000 HTTP/1.1" 200 5510 3 0.007 0.017 ro
+2026-12-01 20:22:42,155 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:42] "GET /web/image/res.users/2/avatar_128?unique=1796156559000 HTTP/1.1" 200 2836 4 0.002 0.029 ro
+2026-12-01 20:22:42,167 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:42] "GET /web/image/res.partner/12/avatar_128?unique=1796150199000 HTTP/1.1" 200 15232 3 0.002 0.037 ro
+2026-12-01 20:22:42,174 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:42] "GET /web/assets/ed7f96a/web.odoo_ui_icons.min.woff2 HTTP/1.1" 200 39616 2 0.001 0.042 ro
+2026-12-01 20:22:42,185 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:42] "GET /web/image/res.partner/10/avatar_128?unique=1796150199000 HTTP/1.1" 200 10692 3 0.003 0.051 ro
+2026-12-01 20:22:42,195 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:42] "GET /web/image/res.partner/16/avatar_128?unique=1796150167000 HTTP/1.1" 200 1464 3 0.002 0.058 ro
+2026-12-01 20:22:42,211 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:42] "GET /web/image/res.partner/11/avatar_128?unique=1796150199000 HTTP/1.1" 200 8472 3 0.001 0.053 ro
+2026-12-01 20:22:42,248 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:42] "GET /odoo/crm HTTP/1.1" 200 8108 31 0.012 0.093 rw
+2026-12-01 20:22:42,251 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Navigation result: {'frameId': '45C361772CF87D04D03508D359B5A68D', 'loaderId': '439612746A5ACFC00423EC1C358783DB', 'isDownload': False}
+2026-12-01 20:22:42,251 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Waiting for frame '45C361772CF87D04D03508D359B5A68D' to stop loading
+2026-12-01 20:22:42,285 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:42] "GET /web/manifest.webmanifest HTTP/1.1" 200 1469 5 0.002 0.007 ro
+2026-12-01 20:22:42,292 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:42] "GET /web/webclient/load_menus HTTP/1.1" 200 187977 0 0 0.016 ro
+2026-12-01 20:22:43,155 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Owl is running in 'dev' mode.
+2026-12-01 20:22:43,156 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Evaluate ready code "!!document.querySelector('.o_kanban_record') && !!navigator.serviceWorker.controller"
+2026-12-01 20:22:43,175 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:43] "GET /web/webclient/translations?hash=03cf325d925f0476815dd1bb06ee2ef24d536f71&lang=en_US HTTP/1.1" 200 69 0 0 0.006 ro
+2026-12-01 20:22:43,182 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:43] "GET /bus/websocket_worker_bundle?v=saas-19.5-1 HTTP/1.1" 304 0 2 0.001 0.009 rw
+2026-12-01 20:22:43,373 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:43] "POST /web/dataset/call_kw/ir.http/lazy_session_info#ir.http.lazy_session_info HTTP/1.1" 200 270 5 0.01 0.022 rw
+2026-12-01 20:22:43,437 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:43] "POST /web/dataset/call_kw/crm.lead/get_views#crm.lead.get_views HTTP/1.1" 200 122103 4 0.007 0.075 ro
+2026-12-01 20:22:43,557 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:43] "POST /mail/store HTTP/1.1" 200 6120 60 0.03 0.17 ro
+2026-12-01 20:22:43,561 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:43] "GET /websocket?version=saas-19.5-1 HTTP/1.1" 503 141 0 0 0.167 rw
+2026-12-01 20:22:43,571 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:43] "POST /web/dataset/call_kw/crm.lead/read_progress_bar#crm.lead.read_progress_bar HTTP/1.1" 200 227 2 0.005 0.152 ro
+2026-12-01 20:22:43,574 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:43] "POST /web/dataset/call_kw/res.users/has_group#res.users.has_group HTTP/1.1" 200 43 0 0 0.143 ro
+2026-12-01 20:22:43,583 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:43] "POST /web/dataset/call_kw/res.users/has_group#res.users.has_group HTTP/1.1" 200 44 0 0 0.036 ro
+2026-12-01 20:22:43,592 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:43] "POST /web/dataset/call_kw/crm.team/get_team_switcher_data#crm.team.get_team_switcher_data HTTP/1.1" 200 351 3 0.001 0.199 rw
+2026-12-01 20:22:43,648 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:43] "POST /web/dataset/call_kw/crm.lead/web_read_group#crm.lead.web_read_group HTTP/1.1" 200 11159 24 0.019 0.207 ro
+2026-12-01 20:22:43,951 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Evaluate ready code "!!document.querySelector('.o-mail-Chatter-logNote:not(:disabled)')"
+2026-12-01 20:22:43,993 33421 INFO crm_rerun_e21b802 odoo.addons.phone_validation.tools.phone_validation: The `phonenumbers` Python module is not installed, contact numbers will not be verified. Please install the `phonenumbers` Python module.
+2026-12-01 20:22:44,038 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:44] "POST /web/dataset/call_kw/crm.lead/web_read#crm.lead.web_read HTTP/1.1" 200 2428 28 0.032 0.041 ro
+2026-12-01 20:22:44,137 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:44] "POST /web/dataset/call_kw/crm.stage/search_read#crm.stage.search_read HTTP/1.1" 200 249 1 0.001 0.005 ro
+2026-12-01 20:22:44,308 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:44] "GET /web/bundle/web.assets_emoji?lang=en_US HTTP/1.1" 200 74 0 0 0.005 ro
+2026-12-01 20:22:44,330 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:44] "POST /html_editor/get_ice_servers HTTP/1.1" 200 42 2 0.001 0.004 rw
+2026-12-01 20:22:44,376 33421 INFO ? odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:44] "GET /crm/static/src/img/pls-tooltip-ai-icon.png HTTP/1.1" 200 2226 0 0 0.002 -
+2026-12-01 20:22:44,393 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:44] "GET /websocket?version=saas-19.5-1 HTTP/1.1" 503 141 0 0 0.002 rw
+2026-12-01 20:22:44,537 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:44] "POST /mail/store HTTP/1.1" 200 6968 56 0.045 0.061 rw
+2026-12-01 20:22:44,543 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:44] "GET /web/assets/44b0db3/web.assets_emoji.min.js HTTP/1.1" 200 458331 2 0.001 0.104 ro
+2026-12-01 20:22:44,674 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:44] "GET /web/bundle/mail.assets_message_email?lang=en_US HTTP/1.1" 200 82 1 0.0 0.011 ro
+2026-12-01 20:22:44,680 33421 INFO ? odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:44] "GET /mail/static/src/img/email_icon.png HTTP/1.1" 200 924 0 0 0.003 -
+2026-12-01 20:22:44,694 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:44] "GET /web/image/res.partner/2/avatar_128?unique=1796152505000 HTTP/1.1" 200 4660 3 0.002 0.013 ro
+2026-12-01 20:22:44,733 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Navigating to: "http://127.0.0.1:36915/odoo/crm"
+2026-12-01 20:22:44,829 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:44] "GET /odoo/crm HTTP/1.1" 200 8108 31 0.022 0.072 rw
+2026-12-01 20:22:44,830 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Navigation result: {'frameId': '45C361772CF87D04D03508D359B5A68D', 'loaderId': 'FF6B6BC1057568F9BBCACBDB7B977122', 'isDownload': False}
+2026-12-01 20:22:44,832 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Waiting for frame '45C361772CF87D04D03508D359B5A68D' to stop loading
+2026-12-01 20:22:44,843 33421 INFO crm_rerun_e21b802 odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/e421ac0/mail.assets_message_email.min.css (id:10342)
+2026-12-01 20:22:44,846 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:44] "GET /web/assets/e421ac0/mail.assets_message_email.min.css HTTP/1.1" 200 329 10 0.005 0.07 ro
+2026-12-01 20:22:44,900 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:44] "GET /web/webclient/load_menus HTTP/1.1" 200 187977 0 0 0.006 ro
+2026-12-01 20:22:45,038 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Owl is running in 'dev' mode.
+2026-12-01 20:22:45,042 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Evaluate ready code "!!document.querySelector('.o_kanban_record')"
+2026-12-01 20:22:45,060 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "GET /web/webclient/translations?hash=03cf325d925f0476815dd1bb06ee2ef24d536f71&lang=en_US HTTP/1.1" 200 69 0 0 0.009 ro
+2026-12-01 20:22:45,063 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "GET /web/manifest.webmanifest HTTP/1.1" 200 1469 5 0.005 0.014 ro
+2026-12-01 20:22:45,067 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "GET /bus/websocket_worker_bundle?v=saas-19.5-1 HTTP/1.1" 304 0 2 0.001 0.011 rw
+2026-12-01 20:22:45,210 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "POST /web/dataset/call_kw/ir.http/lazy_session_info#ir.http.lazy_session_info HTTP/1.1" 200 270 5 0.009 0.012 rw
+2026-12-01 20:22:45,266 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "POST /web/dataset/call_kw/crm.lead/get_views#crm.lead.get_views HTTP/1.1" 200 122103 4 0.008 0.063 ro
+2026-12-01 20:22:45,363 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "POST /mail/store HTTP/1.1" 200 6120 60 0.033 0.122 ro
+2026-12-01 20:22:45,372 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "POST /web/dataset/call_kw/crm.team/get_team_switcher_data#crm.team.get_team_switcher_data HTTP/1.1" 200 351 3 0.001 0.129 rw
+2026-12-01 20:22:45,380 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "POST /web/dataset/call_kw/crm.lead/read_progress_bar#crm.lead.read_progress_bar HTTP/1.1" 200 227 2 0.003 0.119 ro
+2026-12-01 20:22:45,381 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "POST /web/dataset/call_kw/res.users/has_group#res.users.has_group HTTP/1.1" 200 43 0 0 0.115 ro
+2026-12-01 20:22:45,383 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "POST /web/dataset/call_kw/res.users/has_group#res.users.has_group HTTP/1.1" 200 44 0 0 0.026 ro
+2026-12-01 20:22:45,389 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "GET /websocket?version=saas-19.5-1 HTTP/1.1" 503 141 0 0 0.154 rw
+2026-12-01 20:22:45,458 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "POST /web/dataset/call_kw/crm.lead/web_read_group#crm.lead.web_read_group HTTP/1.1" 200 11159 24 0.021 0.178 ro
+2026-12-01 20:22:45,659 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Evaluate ready code "!!([...document.querySelectorAll('button,a,span')].find(e => e.textContent.trim() === 'CRM offline access'))"
+2026-12-01 20:22:45,680 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 200 2836 4 0.002 0.011 ro
+2026-12-01 20:22:45,758 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Evaluate ready code "!!document.querySelector('input[name=confirmation]')"
+2026-12-01 20:22:45,830 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "GET /scoped_app?app_id=crm&path=odoo%2Fcrm HTTP/1.1" 200 1381 5 0.003 0.032 rw
+2026-12-01 20:22:45,840 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "GET /web/manifest.scoped_app_manifest?app_id=crm&path=%2Fodoo%2Fcrm&app_name=CRM HTTP/1.1" 200 297 0 0 0.003 rw
+2026-12-01 20:22:45,849 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Evaluate ready code "document.body.innerText.includes('Offline access is ready')"
+2026-12-01 20:22:45,899 33421 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 MgujdULD - [01/Dec/2026 20:22:45] "GET /odoo/crm HTTP/1.1" 200 8108 31 0.014 0.03 rw
+2026-12-01 20:22:46,361 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Navigating to: "http://127.0.0.1:36915/odoo/crm/31"
+2026-12-01 20:22:51,394 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Navigation result: {'frameId': '45C361772CF87D04D03508D359B5A68D', 'loaderId': '2F6EA4D973A34F266EBEA3780180B538', 'isDownload': False}
+2026-12-01 20:22:51,394 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Waiting for frame '45C361772CF87D04D03508D359B5A68D' to stop loading
+2026-12-01 20:22:51,468 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Evaluate ready code "!!document.querySelector('#offline_unlock:not([hidden])')"
+2026-12-01 20:22:51,477 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Navigating to: "http://127.0.0.1:36915/odoo/crm"
+2026-12-01 20:22:51,495 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Navigation result: {'frameId': '45C361772CF87D04D03508D359B5A68D', 'loaderId': '6BDE120391AD3B299EC2F3161D315FE4', 'isDownload': False}
+2026-12-01 20:22:51,495 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Waiting for frame '45C361772CF87D04D03508D359B5A68D' to stop loading
+2026-12-01 20:22:51,541 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Evaluate ready code "!!document.querySelector('#offline_unlock:not([hidden])')"
+2026-12-01 20:22:51,566 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Evaluate ready code "!document.getElementById('offline_unlock_error').hidden"
+2026-12-01 20:22:51,713 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Evaluate ready code "!!document.querySelector('.o_kanban_record')"
+2026-12-01 20:22:52,069 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Owl is running in 'dev' mode.
+2026-12-01 20:22:52,099 33421 WARNING crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Error while loading SharedWorker, fallback on Worker:  Event(isTrusted=true, type='error', target=SharedWorker, currentTarget=SharedWorker, eventPhase=2)
+2026-12-01 20:22:52,192 33421 WARNING crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Worker service failed to initialize:  Event(isTrusted=true, type='error', target=Worker, currentTarget=Worker, eventPhase=2)
+2026-12-01 20:22:52,193 33421 WARNING crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: BusService: Real-time notifications disabled (WorkerService failed to start).
+2026-12-01 20:22:52,193 33421 WARNING crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Worker service failed to initialize, cannot send message.
+2026-12-01 20:22:52,193 33421 WARNING crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Worker service failed to initialize, cannot send message.
+2026-12-01 20:22:52,194 33421 WARNING crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Worker service failed to initialize, cannot send message.
+2026-12-01 20:22:52,195 33421 WARNING crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Worker service failed to initialize, cannot send message.
+2026-12-01 20:22:52,195 33421 WARNING crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Worker service failed to initialize, cannot send message.
+2026-12-01 20:22:52,195 33421 WARNING crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Worker service failed to initialize, cannot send message.
+2026-12-01 20:22:52,196 33421 WARNING crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Worker service failed to initialize, cannot send message.
+2026-12-01 20:22:52,196 33421 WARNING crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Worker service failed to initialize, cannot send message.
+2026-12-01 20:22:52,196 33421 WARNING crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Worker service failed to initialize, cannot send message.
+2026-12-01 20:22:52,196 33421 WARNING crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Worker service failed to initialize, cannot send message.
+2026-12-01 20:22:52,562 33421 WARNING crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Worker service failed to initialize, cannot send message.
+2026-12-01 20:22:52,562 33421 WARNING crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch.browser: Worker service failed to initialize, cannot send message.
+2026-12-01 20:23:51,714 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Asking for screenshot
+2026-12-01 20:23:51,716 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Ready code last try result: {'type': 'boolean', 'value': False}
+2026-12-01 20:23:51,738 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline: ======================================================================
+2026-12-01 20:23:51,738 33421 ERROR crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline: FAIL: TestCrmOfflinePhone.test_cold_launch
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/crm/tests/test_crm_offline.py", line 459, in test_cold_launch
+    self.assertTrue(browser._wait_ready("!!document.querySelector('.o_kanban_record')"))
+AssertionError: False is not true
+
+2026-12-01 20:23:51,867 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Closing chrome headless with pid 33439
+2026-12-01 20:23:51,869 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Screenshot in: /tmp/rerun-e21b802-tools/screenshots/crm_rerun_e21b802/screenshots/sc_failed_ready_20261201_202351_866479_test_cold_launch.png
+2026-12-01 20:23:51,870 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Closing websocket connection
+2026-12-01 20:23:51,871 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Terminating chrome headless with pid 33439
+2026-12-01 20:23:52,334 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Chrome Log in: /tmp/rerun-e21b802-tools/screenshots/crm_rerun_e21b802/chrome_logs/chrome_log_20261201_202352_334315_test_cold_launch.txt
+2026-12-01 20:23:52,335 33421 INFO crm_rerun_e21b802 odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch: Removing chrome user profile "/tmp/tmp5ffpote5_chrome_odoo"
+2026-12-01 20:23:52,400 33421 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_attachment: filestore gc 1 checked, 1 removed
+2026-12-01 20:23:52,401 33421 INFO crm_rerun_e21b802 odoo.service.server: 1 post-tests in 75.76s, 1415 queries
+2026-12-01 20:23:52,401 33421 INFO crm_rerun_e21b802 odoo.tests.stats: crm: 3 tests 73.16s 860 queries
+2026-12-01 20:23:52,402 33421 ERROR crm_rerun_e21b802 odoo.tests.result: 1 failed, 0 error(s) of 1 tests when loading database 'crm_rerun_e21b802'
+2026-12-01 20:23:52,402 33421 INFO crm_rerun_e21b802 odoo.service.server.ThreadedServer: Failed: odoo.addons.crm.tests.test_crm_offline.TestCrmOfflinePhone.test_cold_launch - False is not true
+2026-12-01 20:23:52,402 33421 INFO crm_rerun_e21b802 odoo.service.server.ThreadedServer: Initiating shutdown
+2026-12-01 20:23:52,402 33421 INFO crm_rerun_e21b802 odoo.service.server.ThreadedServer: Hit CTRL-C again or send a second signal to force the shutdown.
+2026-12-01 20:23:52,402 33421 INFO crm_rerun_e21b802 odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-12-01 20:23:52,504 33421 INFO crm_rerun_e21b802 odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 1 connections 

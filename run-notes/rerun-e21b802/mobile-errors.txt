@@ -1,0 +1,74 @@
+@web/views/calendar/calendar_view/calendar should show date information on header  [mobile.log:1816]
+[HOOT] Test "@web/views/calendar/calendar_view/calendar should show date information on header" failed:
+
+Failed assertion:
+
+4. [errors] 1 unverified error(s)
+
+Error during test:
+
+test "calendar should show date information on header" timed out after 15000 milliseconds
+
+@web/views/calendar/calendar_view/Scale: scale default is fetched from localStorage  [mobile.log:1828]
+[HOOT] Test "@web/views/calendar/calendar_view/Scale: scale default is fetched from localStorage" failed:
+
+Failed assertion:
+
+4. [verifySteps] expected the following steps
+> Expected: [
+  "scale_year",
+]
+> Received: [
+  "scale_year",
+  "scale_year",
+]
+
+@web/views/calendar/calendar_view/save selected date during view switching  [mobile.log:1870]
+[HOOT] Test "@web/views/calendar/calendar_view/save selected date during view switching" failed:
+
+Failed assertions:
+
+1. [toHaveText] expected at least 1 element and got 0 elements matching ".o_calendar_header h5"
+> Elements found: 0
+
+2. [errors] 2 unverified error(s)
+
+Errors during test:
+
+Cannot read properties of null (reading 'classList')
+
+cannot execute drag helper `cancel`: drag sequence has been ended by `drop`
+
+@web/views/calendar/calendar_view/check if active fields are fetched in addition to field names in record data(search_read rpc)  [mobile.log:1885]
+[HOOT] Test "@web/views/calendar/calendar_view/check if active fields are fetched in addition to field names in record data(search_read rpc)" failed:
+
+Failed assertion:
+
+1. [toHaveText] expected 1 element matching ".o_calendar_header h5" to have the given text
+1.1. (<h5.d-inline-flex.ps-lg-2.ps-print-0.mb-0>)
+> Expected: "December 2015 - January 2016
+Week 53"
+> Received: "December 2016
+Week 50"
+
+@mail/discuss/call/call_integration/Can join a call in p2p  [mobile.log:4683]
+[HOOT] Test "@mail/discuss/call/call_integration/Can join a call in p2p" failed:
+
+Failed assertion:
+
+5. [errors] 1 unverified error(s)
+
+Error during test:
+
+test "Can join a call in p2p" timed out after 15000 milliseconds
+
+odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile  [mobile.log:4823]
+FAIL: MobileWebSuite.test_unit_mobile
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_js.py", line 217, in test_unit_mobile
+    self.browser_js(f'/web/tests?&headless&loglevel=2&preset=mobile&tag=-headless&timeout=15000{filters}', "", "", login='admin', timeout=timeout, success_signal="[HOOT] Test suite succeeded", error_checker=unit_test_error_checker)
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: Some tests failed: see above for details
+Failed tests link: http://127.0.0.1:17872/web/tests?preset=mobile&id=c1b76482&id=7de623f0&id=13c74140&id=d10c0694&id=b27b8dfd&debugTest=true&debug=assets
+

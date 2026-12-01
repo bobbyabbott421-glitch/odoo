@@ -1,0 +1,185 @@
+2026-12-01 20:23:54,352 33739 INFO ? odoo: Odoo version 20.0
+2026-12-01 20:23:54,352 33739 INFO ? odoo: Using configuration file at /workspace/odoo-env/odoo.conf
+2026-12-01 20:23:54,352 33739 INFO ? odoo: addons paths: _NamespacePath(['/workspace/odoo/odoo/addons', '/workspace/odoo-env/data/addons/20.0', '/workspace/odoo/addons'])
+2026-12-01 20:23:54,352 33739 INFO ? odoo: database: odoo@/workspace/odoo-env/run:5432
+2026-12-01 20:23:54,816 33739 INFO ? odoo.service.server: HTTP service running on 127.0.0.1:17872
+2026-12-01 20:23:54,825 33739 INFO crm_rerun_e21b802 odoo.tests.common: Importing test framework
+2026-12-01 20:23:54,842 33739 INFO crm_rerun_e21b802 odoo.modules.loading: loading 1 modules...
+2026-12-01 20:23:54,877 33739 INFO crm_rerun_e21b802 odoo.modules.loading: 1 modules loaded in 0.03s, 0 queries (+0 extra)
+2026-12-01 20:23:54,935 33739 INFO crm_rerun_e21b802 odoo.modules.loading: loading 226 modules...
+2026-12-01 20:23:55,078 33739 WARNING crm_rerun_e21b802 odoo.addons.mail.controllers.attachment: markdown2 is not installed, markdown will not be rendered
+2026-12-01 20:23:56,726 33739 INFO crm_rerun_e21b802 odoo.modules.loading: 226 modules loaded in 1.79s, 0 queries (+0 extra)
+2026-12-01 20:23:57,128 33739 INFO crm_rerun_e21b802 odoo.modules.loading: Modules loaded.
+2026-12-01 20:23:57,331 33739 INFO crm_rerun_e21b802 odoo.registry: Registry loaded in 2.514s
+2026-12-01 20:23:57,331 33739 INFO crm_rerun_e21b802 odoo.service.server: Starting post tests
+2026-12-01 20:23:57,441 33739 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: Pregenerating assets bundles
+2026-12-01 20:23:59,374 33739 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: JS Assets bundles generated in 1.3592047691345215 seconds
+2026-12-01 20:23:59,375 33739 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: Binary Assets bundles generated in 0.0009069442749023438 seconds
+2026-12-01 20:23:59,833 33739 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: CSS Assets bundles generated in 0.45784687995910645 seconds
+2026-12-01 20:23:59,989 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register: Starting TestWEventRegister.test_internal_user_register ...
+2026-12-01 20:24:00,620 33739 INFO crm_rerun_e21b802 odoo.addons.phone_validation.tools.phone_validation: The `phonenumbers` Python module is not installed, contact numbers will not be verified. Please install the `phonenumbers` Python module.
+2026-12-01 20:24:01,557 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Chrome pid: 33745
+2026-12-01 20:24:01,558 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Chrome headless temporary user profile dir: /tmp/tmpmr8agcw6_chrome_odoo
+2026-12-01 20:24:01,558 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Issuing json command http://127.0.0.1:41759/json/version
+2026-12-01 20:24:01,566 33739 INFO crm_rerun_e21b802 odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:41759', path='/json/version', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-12-01 20:24:01,631 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Browser version: Chrome/156.0.8078.79
+2026-12-01 20:24:01,631 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Issuing json command http://127.0.0.1:41759/json
+2026-12-01 20:24:01,632 33739 INFO crm_rerun_e21b802 odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:41759', path='/json', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-12-01 20:24:01,663 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Websocket url found: ws://127.0.0.1:41759/devtools/page/C2ED7652CA6284797183EB072719174E
+2026-12-01 20:24:01,693 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Enable chrome headless console log notification
+2026-12-01 20:24:01,713 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Chrome headless enable page notifications
+2026-12-01 20:24:01,879 33739 INFO crm_rerun_e21b802 odoo.addons.base.models.res_users: Login successful for login:user_internal from n/a
+2026-12-01 20:24:01,898 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Setting session cookie in browser
+2026-12-01 20:24:01,902 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Open "http://127.0.0.1:17872/event" in browser
+2026-12-01 20:24:01,902 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Navigating to: "http://127.0.0.1:17872/event"
+2026-12-01 20:24:01,920 33739 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_http: Generating routing map for key 1
+2026-12-01 20:24:02,105 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /event HTTP/1.1" 200 86955 197 0.129 1.072 rw
+2026-12-01 20:24:02,107 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Navigation result: {'frameId': 'C2ED7652CA6284797183EB072719174E', 'loaderId': 'E27B9A5A0C708328361ACF45C21C901B', 'isDownload': False}
+2026-12-01 20:24:02,107 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Evaluate ready code "odoo.isTourReady('wevent_register')"
+2026-12-01 20:24:02,127 33739 INFO crm_rerun_e21b802 odoo.tests.common: External chrome request during tests: Return empty file for https://fonts.googleapis.com/css?family=Inter:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap&subset=latin,latin-ext,vietnamese
+2026-12-01 20:24:02,128 33739 INFO crm_rerun_e21b802 odoo.tests.common: External chrome request during tests: Return empty file for https://fonts.googleapis.com/css?family=Inter+Tight:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap&subset=latin,latin-ext,vietnamese
+2026-12-01 20:24:02,152 33739 INFO crm_rerun_e21b802 odoo.addons.base.models.assetsbundle: Found a similar attachment for /web/assets/1/357f262/web.material_symbols_outlined.min.woff2, copying from /web/assets/357f262/web.material_symbols_outlined.min.woff2
+2026-12-01 20:24:03,164 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /web/assets/1/357f262/web.material_symbols_outlined.min.woff2 HTTP/1.1" 200 38596 7 0.004 1.247 ro
+2026-12-01 20:24:03,166 33739 INFO crm_rerun_e21b802 odoo.addons.base.models.assetsbundle: Found a similar attachment for /web/assets/1/ed7f96a/web.odoo_ui_icons.min.woff2, copying from /web/assets/ed7f96a/web.odoo_ui_icons.min.woff2
+2026-12-01 20:24:03,175 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /web/assets/1/ed7f96a/web.odoo_ui_icons.min.woff2 HTTP/1.1" 200 39616 7 0.003 0.032 ro
+2026-12-01 20:24:03,189 33739 INFO crm_rerun_e21b802 odoo.addons.base.models.assetsbundle: Found a similar attachment for /web/assets/1/933733c/web.assets_frontend.min.css, copying from /web/assets/933733c/web.assets_frontend.min.css
+2026-12-01 20:24:03,300 33739 INFO crm_rerun_e21b802 odoo.addons.base.models.assetsbundle: Found a similar attachment for /web/assets/1/70740cd/web.assets_frontend_minimal.min.js, copying from /web/assets/70740cd/web.assets_frontend_minimal.min.js
+2026-12-01 20:24:03,309 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /web/assets/1/70740cd/web.assets_frontend_minimal.min.js HTTP/1.1" 200 58372 7 0.004 0.118 ro
+2026-12-01 20:24:03,310 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /web/assets/1/933733c/web.assets_frontend.min.css HTTP/1.1" 200 1317887 7 0.088 0.084 ro
+2026-12-01 20:24:03,325 33739 INFO crm_rerun_e21b802 odoo.addons.base.models.assetsbundle: Found a similar attachment for /web/assets/1/6e80696/web.__assets_tests_call__.min.js, copying from /web/assets/6e80696/web.__assets_tests_call__.min.js
+2026-12-01 20:24:03,341 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /web/assets/1/6e80696/web.__assets_tests_call__.min.js HTTP/1.1" 200 1149574 7 0.003 0.019 ro
+2026-12-01 20:24:03,416 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /event/manifest.webmanifest HTTP/1.1" 200 482 0 0 0.004 ro
+2026-12-01 20:24:03,457 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /website_event/static/src/img/event_cover_4.jpg HTTP/1.1" 200 218507 0 0 0.003 -
+2026-12-01 20:24:03,471 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /website_event/static/src/img/event_cover_7.jpg HTTP/1.1" 200 63219 0 0 0.012 -
+2026-12-01 20:24:03,472 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /website_event/static/src/img/event_cover_2.jpg HTTP/1.1" 200 179264 0 0 0.01 -
+2026-12-01 20:24:03,475 33739 INFO ? odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /website_event/static/src/img/event_cover_1.jpg HTTP/1.1" 200 83045 0 0 0.013 -
+2026-12-01 20:24:03,476 33739 INFO ? odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /website_event/static/src/img/event_cover_3.jpg HTTP/1.1" 200 219399 0 0 0.01 -
+2026-12-01 20:24:03,477 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /website_event/static/src/img/event_cover_0.jpg HTTP/1.1" 200 253769 0 0 0.014 -
+2026-12-01 20:24:03,484 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /website_event/static/src/img/event_cover_5.jpg HTTP/1.1" 200 153787 0 0 0.004 -
+2026-12-01 20:24:03,546 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /web/assets/357f262/web.material_symbols_outlined.min.woff2 HTTP/1.1" 200 38596 2 0.002 0.009 ro
+2026-12-01 20:24:03,551 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /web/assets/ed7f96a/web.odoo_ui_icons.min.woff2 HTTP/1.1" 200 39616 2 0.001 0.012 ro
+2026-12-01 20:24:03,562 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /web/image/website/1/logo/My%20Website?unique=62ab3a6 HTTP/1.1" 200 8689 2 0.004 0.007 ro
+2026-12-01 20:24:03,591 33739 INFO crm_rerun_e21b802 odoo.addons.base.models.assetsbundle: Found a similar attachment for /web/assets/1/14eb585/web.assets_frontend_lazy.min.js, copying from /web/assets/14eb585/web.assets_frontend_lazy.min.js
+2026-12-01 20:24:03,679 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /web/assets/1/14eb585/web.assets_frontend_lazy.min.js HTTP/1.1" 200 5217583 7 0.004 0.099 ro
+2026-12-01 20:24:03,739 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:02] "GET /web/image/website/1/favicon?unique=62ab3a6 HTTP/1.1" 200 1150 2 0.002 0.008 ro
+2026-12-01 20:24:03,049 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register.browser: Owl is running in 'dev' mode.
+2026-12-01 20:24:03,099 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:03] "GET /website/translations?hash=&lang=en_US HTTP/1.1" 200 2356 1 0.001 0.008 ro
+2026-12-01 20:24:04,158 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:03] "GET /im_livechat/assets_embed.css HTTP/1.1" 200 591677 2 0.001 0.02 rw
+2026-12-01 20:24:04,169 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:03] "GET /event/service-worker.js HTTP/1.1" 200 11781 0 0 0.009 ro
+2026-12-01 20:24:04,182 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Evaluate test code "odoo.startTour('wevent_register', {"stepDelay": 0, "debug": false})"
+2026-12-01 20:24:04,191 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:03] "GET /website_event_track/static/lib/idb-keyval/idb-keyval.js HTTP/1.1" 200 2848 0 0 0.001 -
+2026-12-01 20:24:04,214 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register.browser: [1/37] Tour wevent_register → Step Go on "Online Reveal" page (trigger: a[href*="/event"]:contains("Online Reveal"):first)
+2026-12-01 20:24:04,228 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:03] "POST /mail/store HTTP/1.1" 200 879 16 0.007 0.021 rw
+2026-12-01 20:24:04,329 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:03] "GET /event/offline HTTP/1.1" 200 30738 28 0.029 0.098 ro
+2026-12-01 20:24:04,335 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:03] "GET /event/online-reveal-testevent-263/ HTTP/1.1" 301 255 2 0.001 0.081 ro
+2026-12-01 20:24:04,352 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:03] "GET /event/online-reveal-testevent-263 HTTP/1.1" 303 323 6 0.003 0.008 ro
+2026-12-01 20:24:04,365 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:03] "GET /event/online-reveal-testevent-263 HTTP/1.1" 303 323 6 0.003 0.009 ro
+2026-12-01 20:24:04,636 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:03] "GET /event/online-reveal-testevent-263/page/home-online-reveal-testevent HTTP/1.1" 200 46671 62 0.053 0.223 ro
+2026-12-01 20:24:04,733 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:03] "GET /event/online-reveal-testevent-263/page/home-online-reveal-testevent HTTP/1.1" 200 46671 42 0.026 0.069 ro
+2026-12-01 20:24:04,742 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:03] "GET /web/assets/1/ed7f96a/web.odoo_ui_icons.min.woff2 HTTP/1.1" 304 0 2 0.001 0.075 ro
+2026-12-01 20:24:04,747 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:03] "GET /web/assets/1/933733c/web.assets_frontend.min.css HTTP/1.1" 304 0 2 0.001 0.079 ro
+2026-12-01 20:24:04,753 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:03] "GET /web/assets/1/357f262/web.material_symbols_outlined.min.woff2 HTTP/1.1" 304 0 2 0.002 0.085 ro
+2026-12-01 20:24:04,002 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/business-workshops-5/register HTTP/1.1" 200 52355 69 0.049 0.211 ro
+2026-12-01 20:24:04,013 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/do-not-click-on-me-8/ HTTP/1.1" 301 241 1 0.0 0.004 ro
+2026-12-01 20:24:04,023 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/do-not-click-on-me-8 HTTP/1.1" 303 359 6 0.003 0.007 ro
+2026-12-01 20:24:04,030 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/openwood-collection-online-reveal-8/page/home-openwood-collection-online-reveal HTTP/1.1" 301 329 1 0.0 0.005 ro
+2026-12-01 20:24:05,179 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/do-not-click-on-me-8/page/home-openwood-collection-online-reveal HTTP/1.1" 200 58805 60 0.038 0.11 ro
+2026-12-01 20:24:05,195 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/conference-for-architects-3/ HTTP/1.1" 301 255 1 0.001 0.008 ro
+2026-12-01 20:24:05,207 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/conference-for-architects-3 HTTP/1.1" 303 327 6 0.003 0.008 ro
+2026-12-01 20:24:05,327 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/conference-for-architects-3/page/home-conference-for-architects HTTP/1.1" 200 44218 59 0.034 0.085 ro
+2026-12-01 20:24:05,340 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/design-fair-los-angeles-1/ HTTP/1.1" 301 251 1 0.0 0.005 ro
+2026-12-01 20:24:05,351 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/design-fair-los-angeles-1 HTTP/1.1" 303 319 6 0.003 0.007 ro
+2026-12-01 20:24:05,481 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/design-fair-los-angeles-1/page/home-design-fair-los-angeles HTTP/1.1" 200 46189 64 0.037 0.092 ro
+2026-12-01 20:24:05,493 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/great-reno-ballon-race-2/ HTTP/1.1" 301 249 1 0.0 0.005 ro
+2026-12-01 20:24:05,504 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/great-reno-ballon-race-2 HTTP/1.1" 303 315 6 0.002 0.008 ro
+2026-12-01 20:24:05,619 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/great-reno-ballon-race-2/page/home-great-reno-ballon-race HTTP/1.1" 200 39891 42 0.035 0.078 ro
+2026-12-01 20:24:05,722 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/live-music-festival-4/register HTTP/1.1" 200 57637 42 0.018 0.079 ro
+2026-12-01 20:24:05,791 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/hockey-tournament-6/register HTTP/1.1" 200 54344 29 0.011 0.052 ro
+2026-12-01 20:24:05,867 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/an-unpublished-event-7/register HTTP/1.1" 200 51076 29 0.014 0.056 ro
+2026-12-01 20:24:05,953 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event HTTP/1.1" 200 86955 45 0.015 0.064 rw
+2026-12-01 20:24:05,971 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:04] "GET /event/online-reveal-testevent-263 HTTP/1.1" 303 323 6 0.002 0.008 ro
+2026-12-01 20:24:05,060 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:05] "GET /event/online-reveal-testevent-263/page/home-online-reveal-testevent HTTP/1.1" 200 46671 42 0.022 0.066 ro
+2026-12-01 20:24:05,075 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:05] "GET /event/do-not-click-on-me-8 HTTP/1.1" 303 359 6 0.002 0.007 ro
+2026-12-01 20:24:06,171 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:05] "GET /event/do-not-click-on-me-8/page/home-openwood-collection-online-reveal HTTP/1.1" 200 58805 44 0.018 0.076 ro
+2026-12-01 20:24:06,190 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:05] "GET /event/conference-for-architects-3 HTTP/1.1" 303 327 6 0.002 0.01 ro
+2026-12-01 20:24:06,263 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:05] "GET /event/conference-for-architects-3/page/home-conference-for-architects HTTP/1.1" 200 44218 43 0.016 0.057 ro
+2026-12-01 20:24:06,279 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:05] "GET /event/design-fair-los-angeles-1 HTTP/1.1" 303 319 6 0.002 0.007 ro
+2026-12-01 20:24:06,375 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:05] "GET /event/design-fair-los-angeles-1/page/home-design-fair-los-angeles HTTP/1.1" 200 46189 48 0.022 0.072 ro
+2026-12-01 20:24:06,388 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:05] "GET /event/great-reno-ballon-race-2 HTTP/1.1" 303 315 6 0.002 0.006 ro
+2026-12-01 20:24:06,446 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:05] "GET /event/great-reno-ballon-race-2/page/home-great-reno-ballon-race HTTP/1.1" 200 39891 26 0.01 0.047 ro
+2026-12-01 20:24:24,227 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:23] "GET /web/assets/1/70740cd/web.assets_frontend_minimal.min.js HTTP/1.1" 304 0 2 0.001 0.006 ro
+2026-12-01 20:24:24,242 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:23] "GET /web/assets/1/6e80696/web.__assets_tests_call__.min.js HTTP/1.1" 304 0 2 0.001 0.004 ro
+2026-12-01 20:24:35,331 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:34] "GET /web/assets/1/14eb585/web.assets_frontend_lazy.min.js HTTP/1.1" 304 0 2 0.001 0.01 ro
+2026-12-01 20:24:35,357 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:34] "GET /web/assets/357f262/web.material_symbols_outlined.min.woff2 HTTP/1.1" 304 0 2 0.001 0.009 ro
+2026-12-01 20:24:35,372 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:34] "GET /web/assets/ed7f96a/web.odoo_ui_icons.min.woff2 HTTP/1.1" 304 0 2 0.009 0.011 ro
+2026-12-01 20:24:35,381 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:34] "GET /web/image/website/1/logo/My%20Website?unique=62ab3a6 HTTP/1.1" 304 0 2 0.002 0.017 ro
+2026-12-01 20:24:35,394 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:34] "GET /event/manifest.webmanifest HTTP/1.1" 200 482 0 0 0.005 ro
+2026-12-01 20:24:35,402 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:34] "GET /web/assets/1/14eb585/web.assets_frontend_lazy.min.js HTTP/1.1" 304 0 2 0.001 0.007 ro
+2026-12-01 20:24:35,689 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register.browser: Owl is running in 'dev' mode.
+2026-12-01 20:24:35,701 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:34] "GET /website/translations?hash=24c63201a155cbb2da8f476c30d395328c16ba05&lang=en_US HTTP/1.1" 200 69 0 0 0.004 ro
+2026-12-01 20:24:35,702 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register.browser: [2/37] Tour wevent_register → Step Browse Talks Menu (trigger: a[href*="#"]:contains("Talks"))
+2026-12-01 20:24:35,741 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:34] "GET /im_livechat/assets_embed.css HTTP/1.1" 304 0 2 0.001 0.023 rw
+2026-12-01 20:24:35,746 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:34] "POST /website/odoo_track HTTP/1.1" 200 41 2 0.006 0.01 rw
+2026-12-01 20:24:35,763 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register.browser: [3/37] Tour wevent_register → Step Browse Talks Submenu (trigger: a.dropdown-item span:contains("Talks"))
+2026-12-01 20:24:35,782 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:34] "POST /mail/store HTTP/1.1" 200 879 16 0.009 0.026 rw
+2026-12-01 20:24:35,880 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:34] "GET /event/online-reveal-testevent-263/register HTTP/1.1" 200 59124 44 0.019 0.101 ro
+2026-12-01 20:24:35,107 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:35] "GET /event/online-reveal-testevent-263/track HTTP/1.1" 200 64829 67 0.04 0.29 ro
+2026-12-01 20:24:36,237 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:35] "GET /event/online-reveal-testevent-263/track HTTP/1.1" 200 64829 49 0.036 0.092 ro
+2026-12-01 20:24:36,244 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:35] "GET /web/assets/1/933733c/web.assets_frontend.min.css HTTP/1.1" 304 0 2 0.001 0.116 ro
+2026-12-01 20:24:36,250 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:35] "GET /web/assets/1/ed7f96a/web.odoo_ui_icons.min.woff2 HTTP/1.1" 304 0 2 0.001 0.116 ro
+2026-12-01 20:24:36,258 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:35] "GET /web/assets/1/357f262/web.material_symbols_outlined.min.woff2 HTTP/1.1" 304 0 2 0.001 0.125 ro
+2026-12-01 20:24:36,460 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:35] "GET /event/online-reveal-testevent-263/agenda HTTP/1.1" 200 56652 60 0.046 0.168 rw
+2026-12-01 20:24:36,614 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:35] "GET /event/online-reveal-testevent-263/track_proposal HTTP/1.1" 200 54486 54 0.036 0.113 rw
+2026-12-01 20:24:36,847 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:35] "GET /event/online-reveal-testevent-263/exhibitors HTTP/1.1" 200 64683 55 0.048 0.182 rw
+2026-12-01 20:24:36,993 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:35] "GET /event/online-reveal-testevent-263/community HTTP/1.1" 200 44072 53 0.043 0.095 rw
+2026-12-01 20:24:37,182 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:36] "GET /event/online-reveal-testevent-263/booth HTTP/1.1" 200 58982 57 0.04 0.139 rw
+2026-12-01 20:24:37,276 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:36] "GET /event/online-reveal-testevent-263/track?search_wishlist=1 HTTP/1.1" 200 58984 48 0.018 0.069 ro
+2026-12-01 20:24:44,814 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:43] "GET /web/assets/1/70740cd/web.assets_frontend_minimal.min.js HTTP/1.1" 304 0 2 0.001 0.007 ro
+2026-12-01 20:24:44,829 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:43] "GET /web/assets/1/6e80696/web.__assets_tests_call__.min.js HTTP/1.1" 304 0 2 0.001 0.004 ro
+2026-12-01 20:25:00,943 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:59] "GET /website_event_track/static/src/img/event_track_default_1.jpeg HTTP/1.1" 200 13487 0 0 0.008 -
+2026-12-01 20:25:00,950 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:59] "GET /web/assets/ed7f96a/web.odoo_ui_icons.min.woff2 HTTP/1.1" 304 0 2 0.002 0.012 ro
+2026-12-01 20:25:00,953 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:59] "GET /web/assets/357f262/web.material_symbols_outlined.min.woff2 HTTP/1.1" 304 0 2 0.001 0.011 ro
+2026-12-01 20:25:00,974 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:00:59] "GET /web/image/website/1/logo/My%20Website?unique=62ab3a6 HTTP/1.1" 304 0 2 0.001 0.009 ro
+2026-12-01 20:25:00,023 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:01:00] "GET /event/manifest.webmanifest HTTP/1.1" 200 482 0 0 0.008 ro
+2026-12-01 20:25:00,036 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:01:00] "GET /web/assets/1/14eb585/web.assets_frontend_lazy.min.js HTTP/1.1" 304 0 2 0.001 0.014 ro
+2026-12-01 20:25:01,494 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register.browser: Owl is running in 'dev' mode.
+2026-12-01 20:25:01,509 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register.browser: [4/37] Tour wevent_register → Step Check we are on the talk list page (trigger: div.plan_your_xp)
+2026-12-01 20:25:01,510 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:01:00] "GET /website/translations?hash=24c63201a155cbb2da8f476c30d395328c16ba05&lang=en_US HTTP/1.1" 200 69 0 0 0.007 ro
+2026-12-01 20:25:01,537 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:01:00] "GET /im_livechat/assets_embed.css HTTP/1.1" 304 0 2 0.001 0.01 rw
+2026-12-01 20:25:01,581 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register.browser: [5/37] Tour wevent_register → Step Go on "What This Event Is All About" talk in List (trigger: a:contains("What This Event Is All About"))
+2026-12-01 20:25:01,605 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:01:00] "POST /website/odoo_track HTTP/1.1" 200 41 2 0.002 0.046 rw
+2026-12-01 20:25:01,627 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:01:00] "POST /mail/store HTTP/1.1" 200 879 16 0.011 0.03 rw
+2026-12-01 20:25:01,747 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:01:00] "GET /event/online-reveal-testevent-263/track?search_wishlist= HTTP/1.1" 200 65081 49 0.015 0.119 ro
+2026-12-01 20:25:01,006 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:01:01] "GET /event/online-reveal-testevent-263/track/what-this-event-is-all-about-70 HTTP/1.1" 200 51447 61 0.056 0.329 ro
+2026-12-01 20:25:01,136 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:01:01] "GET /event/online-reveal-testevent-263/track/live-testimonial-71 HTTP/1.1" 200 50508 45 0.033 0.34 ro
+2026-12-01 20:25:01,140 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:01:01] "GET /web/assets/1/357f262/web.material_symbols_outlined.min.woff2 HTTP/1.1" 304 0 2 0.001 0.105 ro
+2026-12-01 20:25:01,146 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:01:01] "GET /web/assets/1/ed7f96a/web.odoo_ui_icons.min.woff2 HTTP/1.1" 304 0 2 0.001 0.11 ro
+2026-12-01 20:25:01,153 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:01:01] "GET /web/assets/1/933733c/web.assets_frontend.min.css HTTP/1.1" 304 0 2 0.002 0.107 ro
+2026-12-01 20:25:02,258 33739 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 DyJPcxMj - [01/Dec/2021 10:01:01] "GET /event/online-reveal-testevent-263/track/our-last-day-together-72 HTTP/1.1" 200 51436 45 0.025 0.09 ro
+2026-12-01 20:25:04,249 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Asking for screenshot
+2026-12-01 20:25:04,250 33739 INFO crm_rerun_e21b802 odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-12-01 20:25:14,417 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Closing chrome headless with pid 33745
+2026-12-01 20:25:14,451 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Closing websocket connection
+2026-12-01 20:25:14,452 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Terminating chrome headless with pid 33745
+2026-12-01 20:25:14,698 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Chrome Log in: /tmp/rerun-e21b802-tools/screenshots/crm_rerun_e21b802/chrome_logs/chrome_log_20211201_100113_696959_test_internal_user_register.txt
+2026-12-01 20:25:14,698 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register: Removing chrome user profile "/tmp/tmpmr8agcw6_chrome_odoo"
+2026-12-01 20:25:14,566 33739 INFO crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register: ======================================================================
+2026-12-01 20:25:14,566 33739 ERROR crm_rerun_e21b802 odoo.addons.test_event_full.tests.test_wevent_register: FAIL: TestWEventRegister.test_internal_user_register
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/test_event_full/tests/test_wevent_register.py", line 51, in test_internal_user_register
+    self.start_tour('/event', 'wevent_register', login='user_internal')
+  File "/workspace/odoo/odoo/tests/common.py", line 3015, in start_tour
+    self.browser_js(url_path=url_path, code=code, ready=ready, timeout=timeout, success_signal="tour succeeded", **kwargs)
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: Script timeout exceeded
+
+2026-12-01 20:25:14,582 33739 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_attachment: filestore gc 7 checked, 1 removed
+2026-12-01 20:25:14,587 33739 INFO crm_rerun_e21b802 odoo.service.server: 1 post-tests in 77.26s, 3198 queries
+2026-12-01 20:25:14,587 33739 INFO crm_rerun_e21b802 odoo.tests.stats: test_event_full: 3 tests 74.75s 2643 queries
+2026-12-01 20:25:14,587 33739 ERROR crm_rerun_e21b802 odoo.tests.result: 1 failed, 0 error(s) of 1 tests when loading database 'crm_rerun_e21b802'
+2026-12-01 20:25:14,587 33739 INFO crm_rerun_e21b802 odoo.service.server.ThreadedServer: Failed: odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register - Script timeout exceeded
+2026-12-01 20:25:14,588 33739 INFO crm_rerun_e21b802 odoo.service.server.ThreadedServer: Initiating shutdown
+2026-12-01 20:25:14,588 33739 INFO crm_rerun_e21b802 odoo.service.server.ThreadedServer: Hit CTRL-C again or send a second signal to force the shutdown.
+2026-12-01 20:25:14,588 33739 INFO crm_rerun_e21b802 odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-12-01 20:25:14,689 33739 INFO crm_rerun_e21b802 odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 1 connections 

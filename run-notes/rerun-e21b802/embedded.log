@@ -1,0 +1,276 @@
+2026-12-01 20:21:59,552 33268 INFO ? odoo: Odoo version 20.0
+2026-12-01 20:21:59,552 33268 INFO ? odoo: Using configuration file at /workspace/odoo-env/odoo.conf
+2026-12-01 20:21:59,552 33268 INFO ? odoo: addons paths: _NamespacePath(['/workspace/odoo/odoo/addons', '/workspace/odoo-env/data/addons/20.0', '/workspace/odoo/addons'])
+2026-12-01 20:21:59,552 33268 INFO ? odoo: database: odoo@/workspace/odoo-env/run:5432
+2026-12-01 20:22:00,066 33268 INFO ? odoo.service.server: HTTP service running on 127.0.0.1:17872
+2026-12-01 20:22:00,075 33268 INFO crm_rerun_e21b802 odoo.tests.common: Importing test framework
+2026-12-01 20:22:00,107 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading 1 modules...
+2026-12-01 20:22:00,111 33268 INFO crm_rerun_e21b802 odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra)
+2026-12-01 20:22:00,142 33268 INFO crm_rerun_e21b802 odoo.modules.loading: updating modules list
+2026-12-01 20:22:00,147 33268 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a
+2026-12-01 20:22:00,757 33268 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['Live Chat'] to user __system__ #1 via n/a
+2026-12-01 20:22:00,757 33268 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['Live Chat'] to user __system__ #1 via n/a
+2026-12-01 20:22:01,105 33268 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_module: ALLOW access to module.button_install on [] to user __system__ #1 via n/a
+2026-12-01 20:22:01,179 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading 226 modules...
+2026-12-01 20:22:01,421 33268 WARNING crm_rerun_e21b802 odoo.addons.mail.controllers.attachment: markdown2 is not installed, markdown will not be rendered
+2026-12-01 20:22:01,816 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Loading module im_livechat (69/226)
+2026-12-01 20:22:02,078 33268 INFO crm_rerun_e21b802 odoo.registry: module im_livechat: creating or updating database tables
+2026-12-01 20:22:02,355 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/security/im_livechat_channel_security.xml
+2026-12-01 20:22:02,698 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/data/mail_templates.xml
+2026-12-01 20:22:02,706 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/data/im_livechat_channel_data.xml
+2026-12-01 20:22:02,709 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/data/im_livechat_chatbot_data.xml
+2026-12-01 20:22:02,718 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/data/digest_data.xml
+2026-12-01 20:22:02,730 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/data/utm_data.xml
+2026-12-01 20:22:02,738 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/views/chatbot_script_answer_views.xml
+2026-12-01 20:22:02,793 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/views/chatbot_script_step_views.xml
+2026-12-01 20:22:02,808 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/views/chatbot_script_views.xml
+2026-12-01 20:22:02,833 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/views/discuss_channel_views.xml
+2026-12-01 20:22:02,899 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/views/res_partner_views.xml
+2026-12-01 20:22:02,955 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/views/im_livechat_channel_views.xml
+2026-12-01 20:22:03,060 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/views/im_livechat_channel_templates.xml
+2026-12-01 20:22:03,080 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/views/im_livechat_chatbot_templates.xml
+2026-12-01 20:22:03,088 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/views/im_livechat_channel_config_views.xml
+2026-12-01 20:22:03,114 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/views/im_livechat_expertise_views.xml
+2026-12-01 20:22:03,132 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/views/im_livechat_channel_member_history_views.xml
+2026-12-01 20:22:03,172 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/views/res_users_views.xml
+2026-12-01 20:22:03,252 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/views/digest_views.xml
+2026-12-01 20:22:03,278 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/views/webclient_templates.xml
+2026-12-01 20:22:03,285 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/report/im_livechat_report_channel_views.xml
+2026-12-01 20:22:03,327 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/report/im_livechat_conversation_report.xml
+2026-12-01 20:22:03,336 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/security/ir.access.csv
+2026-12-01 20:22:03,420 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Module im_livechat: loading demo
+2026-12-01 20:22:03,420 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_channel.xml
+2026-12-01 20:22:03,425 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_chatbot.xml
+2026-12-01 20:22:03,430 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_chatbot_session_1.xml
+2026-12-01 20:22:03,438 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_chatbot_session_2.xml
+2026-12-01 20:22:03,442 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_chatbot_session_3.xml
+2026-12-01 20:22:03,448 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_session_1.xml
+2026-12-01 20:22:03,455 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_session_2.xml
+2026-12-01 20:22:03,460 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_session_3.xml
+2026-12-01 20:22:03,465 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_session_4.xml
+2026-12-01 20:22:03,473 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_session_5.xml
+2026-12-01 20:22:03,477 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_session_6.xml
+2026-12-01 20:22:03,482 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_session_7.xml
+2026-12-01 20:22:03,487 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_session_8.xml
+2026-12-01 20:22:03,493 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_session_9.xml
+2026-12-01 20:22:03,500 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_session_10.xml
+2026-12-01 20:22:03,507 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_session_11.xml
+2026-12-01 20:22:03,511 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_session_12.xml
+2026-12-01 20:22:03,516 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_session_13.xml
+2026-12-01 20:22:03,519 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_session_14.xml
+2026-12-01 20:22:03,524 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_session_15.xml
+2026-12-01 20:22:03,527 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_support_bot.xml
+2026-12-01 20:22:03,535 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_support_bot_session_1.xml
+2026-12-01 20:22:03,543 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_support_bot_session_2.xml
+2026-12-01 20:22:03,549 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_support_bot_session_3.xml
+2026-12-01 20:22:03,554 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_support_bot_session_4.xml
+2026-12-01 20:22:03,564 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_support_bot_session_5.xml
+2026-12-01 20:22:03,569 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_support_bot_session_6.xml
+2026-12-01 20:22:03,577 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading im_livechat/demo/im_livechat_channel/im_livechat_support_bot_session_7.xml
+2026-12-01 20:22:03,724 33268 INFO crm_rerun_e21b802 odoo.registry: Registry changed, signaling through the database
+2026-12-01 20:22:03,814 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Module im_livechat loaded in 2.00s, 1976 queries (+1976 other)
+2026-12-01 20:22:03,978 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Loading module crm_livechat (83/226)
+2026-12-01 20:22:04,300 33268 INFO crm_rerun_e21b802 odoo.registry: module crm_livechat: creating or updating database tables
+2026-12-01 20:22:04,468 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading crm_livechat/data/crm_livechat_chatbot_data.xml
+2026-12-01 20:22:04,472 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading crm_livechat/views/chatbot_script_views.xml
+2026-12-01 20:22:04,535 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading crm_livechat/views/chatbot_script_step_views.xml
+2026-12-01 20:22:04,549 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading crm_livechat/views/crm_lead_views.xml
+2026-12-01 20:22:04,579 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading crm_livechat/views/discuss_channel_views.xml
+2026-12-01 20:22:04,604 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading crm_livechat/security/ir.access.csv
+2026-12-01 20:22:04,654 33268 INFO crm_rerun_e21b802 odoo.registry: Registry changed, signaling through the database
+2026-12-01 20:22:04,665 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Module crm_livechat loaded in 0.69s, 335 queries (+335 other)
+2026-12-01 20:22:04,679 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Loading module hr_livechat (93/226)
+2026-12-01 20:22:04,823 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading hr_livechat/views/discuss_channel_views.xml
+2026-12-01 20:22:04,884 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading hr_livechat/views/im_livechat_channel_member_history_views.xml
+2026-12-01 20:22:04,903 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading hr_livechat/views/im_livechat_report_channel_views.xml
+2026-12-01 20:22:04,932 33268 INFO crm_rerun_e21b802 odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable', 'templates']
+2026-12-01 20:22:04,935 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Module hr_livechat loaded in 0.26s, 77 queries (+77 other)
+2026-12-01 20:22:05,010 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Loading module spreadsheet_dashboard_im_livechat (112/226)
+2026-12-01 20:22:05,237 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading spreadsheet_dashboard_im_livechat/data/livechat_ongoing_sessions_actions.xml
+2026-12-01 20:22:05,248 33268 INFO crm_rerun_e21b802 odoo.models.unlink: User #1 deleted ir.actions.act_window.view records with IDs: [475, 476]
+2026-12-01 20:22:05,265 33268 INFO crm_rerun_e21b802 odoo.models.unlink: User #1 deleted ir.actions.act_window.view records with IDs: [477, 478]
+2026-12-01 20:22:05,276 33268 INFO crm_rerun_e21b802 odoo.models.unlink: User #1 deleted ir.actions.act_window.view records with IDs: [479, 480]
+2026-12-01 20:22:05,285 33268 INFO crm_rerun_e21b802 odoo.models.unlink: User #1 deleted ir.actions.act_window.view records with IDs: [481, 482]
+2026-12-01 20:22:05,295 33268 INFO crm_rerun_e21b802 odoo.models.unlink: User #1 deleted ir.actions.act_window.view records with IDs: [483, 484]
+2026-12-01 20:22:05,301 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading spreadsheet_dashboard_im_livechat/data/dashboards.xml
+2026-12-01 20:22:05,338 33268 INFO crm_rerun_e21b802 odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable']
+2026-12-01 20:22:05,339 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Module spreadsheet_dashboard_im_livechat loaded in 0.33s, 168 queries (+168 other)
+2026-12-01 20:22:05,355 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Loading module website_livechat (119/226)
+2026-12-01 20:22:05,468 33268 INFO crm_rerun_e21b802 odoo.registry: module website_livechat: creating or updating database tables
+2026-12-01 20:22:05,605 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading website_livechat/views/website_livechat.xml
+2026-12-01 20:22:05,669 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading website_livechat/views/res_config_settings_views.xml
+2026-12-01 20:22:05,890 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading website_livechat/views/im_livechat_chatbot_script_view.xml
+2026-12-01 20:22:05,909 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading website_livechat/views/website_visitor_views.xml
+2026-12-01 20:22:06,026 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading website_livechat/views/im_livechat_channel_add.xml
+2026-12-01 20:22:06,039 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading website_livechat/data/website_livechat_data.xml
+2026-12-01 20:22:06,042 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading website_livechat/security/ir.access.csv
+2026-12-01 20:22:06,069 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Module website_livechat: loading demo
+2026-12-01 20:22:06,069 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading website_livechat/data/website_livechat_chatbot_demo.xml
+2026-12-01 20:22:06,071 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading website_livechat/demo/im_livechat_session_11.xml
+2026-12-01 20:22:06,094 33268 INFO crm_rerun_e21b802 odoo.registry: Registry changed, signaling through the database
+2026-12-01 20:22:06,110 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Module website_livechat loaded in 0.76s, 547 queries (+547 other)
+2026-12-01 20:22:06,198 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Loading module website_crm_livechat (146/226)
+2026-12-01 20:22:06,395 33268 INFO crm_rerun_e21b802 odoo.registry: module website_crm_livechat: creating or updating database tables
+2026-12-01 20:22:06,502 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading website_crm_livechat/views/website_crm_lead_views.xml
+2026-12-01 20:22:06,595 33268 INFO crm_rerun_e21b802 odoo.registry: Registry changed, signaling through the database
+2026-12-01 20:22:06,598 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Module website_crm_livechat loaded in 0.40s, 166 queries (+166 other)
+2026-12-01 20:22:06,726 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Loading module test_discuss_full (195/226)
+2026-12-01 20:22:07,022 33268 INFO crm_rerun_e21b802 odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable']
+2026-12-01 20:22:07,027 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Module test_discuss_full loaded in 0.30s, 15 queries (+15 other)
+2026-12-01 20:22:07,047 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Loading module test_crm_full (205/226)
+2026-12-01 20:22:07,315 33268 INFO crm_rerun_e21b802 odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable']
+2026-12-01 20:22:07,321 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Module test_crm_full loaded in 0.27s, 15 queries (+15 other)
+2026-12-01 20:22:07,325 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Loading module test_website_modules (207/226)
+2026-12-01 20:22:07,485 33268 INFO crm_rerun_e21b802 odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable']
+2026-12-01 20:22:07,592 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Module test_website_modules loaded in 0.27s, 14 queries (+14 other)
+2026-12-01 20:22:07,624 33268 INFO crm_rerun_e21b802 odoo.modules.loading: 226 modules loaded in 6.45s, 3313 queries (+3313 extra)
+2026-12-01 20:22:08,456 33268 INFO crm_rerun_e21b802 odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [113765, 113666]
+2026-12-01 20:22:08,467 33268 INFO crm_rerun_e21b802 odoo.registry: verifying fields for every extended model
+2026-12-01 20:22:08,528 33268 INFO crm_rerun_e21b802 odoo.fields: Prepare computation of website.show_line_subtotals_tax_selection in 0 records
+2026-12-01 20:22:09,607 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Modules loaded.
+2026-12-01 20:22:09,632 33268 INFO crm_rerun_e21b802 odoo.registry: Registry changed, signaling through the database
+2026-12-01 20:22:09,635 33268 INFO crm_rerun_e21b802 odoo.registry: Registry loaded in 9.567s
+2026-12-01 20:22:09,635 33268 INFO crm_rerun_e21b802 odoo.service.server: Starting post tests
+2026-12-01 20:22:09,640 33268 INFO crm_rerun_e21b802 odoo.registry: Reloading the model registry after database signaling.
+2026-12-01 20:22:09,657 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading 1 modules...
+2026-12-01 20:22:09,663 33268 INFO crm_rerun_e21b802 odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra)
+2026-12-01 20:22:09,667 33268 INFO crm_rerun_e21b802 odoo.modules.loading: loading 226 modules...
+2026-12-01 20:22:09,755 33268 INFO crm_rerun_e21b802 odoo.modules.loading: 226 modules loaded in 0.09s, 0 queries (+0 extra)
+2026-12-01 20:22:10,205 33268 INFO crm_rerun_e21b802 odoo.modules.loading: Modules loaded.
+2026-12-01 20:22:10,238 33268 INFO crm_rerun_e21b802 odoo.registry: Registry loaded in 0.599s
+2026-12-01 20:22:10,239 33268 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: Pregenerating assets bundles
+2026-12-01 20:22:12,066 33268 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: JS Assets bundles generated in 1.2981889247894287 seconds
+2026-12-01 20:22:12,067 33268 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: Binary Assets bundles generated in 0.0011286735534667969 seconds
+2026-12-01 20:22:12,563 33268 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_qweb: CSS Assets bundles generated in 0.49546241760253906 seconds
+2026-12-01 20:22:12,619 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js: Starting ExternalTestSuite.test_external_livechat ...
+2026-12-01 20:22:13,045 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Chrome pid: 33284
+2026-12-01 20:22:13,046 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Chrome headless temporary user profile dir: /tmp/tmpfgxp18rb_chrome_odoo
+2026-12-01 20:22:13,046 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Issuing json command http://127.0.0.1:39703/json/version
+2026-12-01 20:22:13,052 33268 INFO crm_rerun_e21b802 odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:39703', path='/json/version', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-12-01 20:22:13,191 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Browser version: Chrome/156.0.8078.79
+2026-12-01 20:22:13,191 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Issuing json command http://127.0.0.1:39703/json
+2026-12-01 20:22:13,193 33268 INFO crm_rerun_e21b802 odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:39703', path='/json', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-12-01 20:22:13,217 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Websocket url found: ws://127.0.0.1:39703/devtools/page/05ED6B6A7F372D8F29BA64B68315D8C8
+2026-12-01 20:22:13,235 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Enable chrome headless console log notification
+2026-12-01 20:22:13,247 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Chrome headless enable page notifications
+2026-12-01 20:22:13,322 33268 INFO crm_rerun_e21b802 odoo.addons.base.models.res_users: Login successful for login:admin from n/a
+2026-12-01 20:22:13,339 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Setting session cookie in browser
+2026-12-01 20:22:13,341 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Open "http://127.0.0.1:17872/web/tests/livechat?headless&loglevel=2&preset=desktop" in browser
+2026-12-01 20:22:13,341 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Navigating to: "http://127.0.0.1:17872/web/tests/livechat?headless&loglevel=2&preset=desktop"
+2026-12-01 20:22:13,372 33268 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_http: Generating routing map for key 1
+2026-12-01 20:22:13,602 33268 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 zGzLM-3C - [01/Dec/2026 20:22:13] "GET /web/tests/livechat?headless&loglevel=2&preset=desktop HTTP/1.1" 200 2014 16 0.012 0.246 rw
+2026-12-01 20:22:13,604 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Navigation result: {'frameId': '05ED6B6A7F372D8F29BA64B68315D8C8', 'loaderId': '803312CF43D0789AB3D0BD5A77FEE50B', 'isDownload': False}
+2026-12-01 20:22:13,605 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Waiting for frame '05ED6B6A7F372D8F29BA64B68315D8C8' to stop loading
+2026-12-01 20:22:13,686 33268 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 zGzLM-3C - [01/Dec/2026 20:22:13] "GET /web/assets/f0b734a/im_livechat.embed_assets_unit_tests_setup.min.css HTTP/1.1" 200 1429597 2 0.001 0.321 ro
+2026-12-01 20:22:13,723 33268 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 zGzLM-3C - [01/Dec/2026 20:22:13] "GET /web/assets/bb618fd/im_livechat.embed_assets_unit_tests.min.js HTTP/1.1" 200 243035 2 0.001 0.011 ro
+2026-12-01 20:22:13,819 33268 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 zGzLM-3C - [01/Dec/2026 20:22:13] "GET /web/assets/a980c92/im_livechat.embed_assets_unit_tests_setup.min.js HTTP/1.1" 200 10987762 2 0.002 0.162 ro
+2026-12-01 20:22:14,377 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Evaluate ready code "document.readyState === 'complete'"
+2026-12-01 20:22:14,383 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Evaluate test code ""
+2026-12-01 20:22:14,397 33268 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 zGzLM-3C - [01/Dec/2026 20:22:14] "GET /web/static/img/favicon.ico HTTP/1.1" 200 1150 0 0 0.006 -
+2026-12-01 20:22:14,457 33268 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 zGzLM-3C - [01/Dec/2026 20:22:14] "POST /web/dataset/call_kw/ir.module.module.dependency/all_dependencies#ir.module.module.dependency.all_dependencies HTTP/1.1" 200 715 17 0.012 0.059 rw
+2026-12-01 20:22:14,531 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Configuration (click to expand)
+2026-12-01 20:22:14,531 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: Object(bail=0, debug='', debugTest=false, events=3, fps=60, fun=false, headless=true, loglevel=2, manual=false, networkDelay='0', notrycatch=false, order='fifo', preset='desktop', random=0, showdetail='first-fail', timeout=5000, filter='', id='[]', tag='[]')
+2026-12-01 20:22:14,531 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: console.groupEnd
+2026-12-01 20:22:14,532 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Starting test suites
+2026-12-01 20:22:14,532 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/autopopup/persisted session"
+2026-12-01 20:22:15,349 33268 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 zGzLM-3C - [01/Dec/2026 20:22:15] "POST /web/model/get_definitions HTTP/1.1" 200 783486 859 0.144 0.658 rw
+2026-12-01 20:22:15,671 33268 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 zGzLM-3C - [01/Dec/2026 20:22:15] "GET /web/assets/357f262/web.material_symbols_outlined.min.woff2 HTTP/1.1" 200 38596 2 0.001 0.011 ro
+2026-12-01 20:22:15,823 33268 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 zGzLM-3C - [01/Dec/2026 20:22:15] "GET /im_livechat/emoji_bundle HTTP/1.1" 200 458331 2 0.001 0.008 rw
+2026-12-01 20:22:16,008 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/autopopup/rule received in init"
+2026-12-01 20:22:16,185 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@im_livechat/embed/autopopup" ended (passed: 2 / time: 1596 ms)
+2026-12-01 20:22:16,232 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [MEMINFO] @im_livechat/embed/autopopup (after GC) - used: 43071557 - total: 73088269 - limit: 4395630592 - tests: 2
+2026-12-01 20:22:16,267 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/chat_bubble/Do not show bot IM status"
+2026-12-01 20:22:16,473 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@im_livechat/embed/chat_bubble" ended (passed: 1 / time: 187 ms)
+2026-12-01 20:22:16,515 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [MEMINFO] @im_livechat/embed/chat_bubble (after GC) - used: 39253813 - total: 83580165 - limit: 4395630592 - tests: 1
+2026-12-01 20:22:16,547 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/chat_window/internal users can upload file to temporary thread"
+2026-12-01 20:22:16,862 33268 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 zGzLM-3C - [01/Dec/2026 20:22:16] "GET /web/static/img/mimetypes/text.svg HTTP/1.1" 200 691 0 0 0.002 -
+2026-12-01 20:22:17,171 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/chat_window/The name of the conversation changes based on the agents' names"
+2026-12-01 20:22:17,754 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/chat_window/Portal users should not be able to start a call"
+2026-12-01 20:22:18,237 33268 INFO crm_rerun_e21b802 odoo.tests.common: External chrome request during tests: returning 404 for https://www.hoot.test/web/image/res.partner/420/avatar_128?access_token=420&unique=1552296600000
+2026-12-01 20:22:18,253 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/chat_window/avatar url contains access token for non-internal users"
+2026-12-01 20:22:18,645 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/chat_window/can close confirm livechat with keyboard"
+2026-12-01 20:22:19,039 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/chat_window/Should not show IM status of agents"
+2026-12-01 20:22:19,458 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/chat_window/Displays the name of agent in welcome message"
+2026-12-01 20:22:19,631 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/chat_window/should not make XMLHttpRequest to server file content when embedded externally"
+2026-12-01 20:22:19,976 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/chat_window/should not allow preview of PDF attachments when embedded externally"
+2026-12-01 20:22:20,261 33268 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 zGzLM-3C - [01/Dec/2026 20:22:20] "GET /web/static/lib/pdfjs/build/pdf.js HTTP/1.1" 200 797534 0 0 0.015 -
+2026-12-01 20:22:20,285 33268 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 zGzLM-3C - [01/Dec/2026 20:22:20] "GET /web/static/lib/pdfjs/build/pdf.worker.js HTTP/1.1" 200 1916063 0 0 0.039 -
+2026-12-01 20:22:20,297 33268 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 zGzLM-3C - [01/Dec/2026 20:22:20] "GET /web/static/img/mimetypes/pdf.svg HTTP/1.1" 200 2113 0 0 0.002 -
+2026-12-01 20:22:20,418 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@im_livechat/embed/chat_window" ended (passed: 9 / time: 3859 ms)
+2026-12-01 20:22:20,475 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: Warning: Setting up fake worker.
+2026-12-01 20:22:20,567 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [MEMINFO] @im_livechat/embed/chat_window (after GC) - used: 71623086 - total: 177572946 - limit: 4395630592 - tests: 9
+2026-12-01 20:22:20,607 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/expirable_storage/value is removed from expirable storage after expiration"
+2026-12-01 20:22:20,613 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/expirable_storage/subscribe/unsubscribe to storage changes"
+2026-12-01 20:22:20,621 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@im_livechat/embed/expirable_storage" ended (passed: 2 / time: 5 ms)
+2026-12-01 20:22:20,683 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [MEMINFO] @im_livechat/embed/expirable_storage (after GC) - used: 65640814 - total: 157125158 - limit: 4395630592 - tests: 2
+2026-12-01 20:22:20,721 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/feedback_panel/Do not ask feedback if empty"
+2026-12-01 20:22:20,858 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/feedback_panel/Close without feedback"
+2026-12-01 20:22:21,418 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/feedback_panel/Last operator leaving ends the livechat"
+2026-12-01 20:22:21,853 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/feedback_panel/Feedback with rating and comment"
+2026-12-01 20:22:22,294 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/feedback_panel/Closing folded chat window should open it with feedback"
+2026-12-01 20:22:22,669 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/feedback_panel/Start new session from feedback panel"
+2026-12-01 20:22:23,041 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/feedback_panel/open review link on good rating"
+2026-12-01 20:22:23,396 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@im_livechat/embed/feedback_panel" ended (passed: 7 / time: 2663 ms)
+2026-12-01 20:22:23,511 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [MEMINFO] @im_livechat/embed/feedback_panel (after GC) - used: 79093120 - total: 199330504 - limit: 4395630592 - tests: 7
+2026-12-01 20:22:23,557 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/history_command/Handle livechat history command"
+2026-12-01 20:22:23,952 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@im_livechat/embed/history_command" ended (passed: 1 / time: 386 ms)
+2026-12-01 20:22:24,044 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [MEMINFO] @im_livechat/embed/history_command (after GC) - used: 70839857 - total: 172854037 - limit: 4395630592 - tests: 1
+2026-12-01 20:22:24,089 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/livechat_button/open/close temporary channel"
+2026-12-01 20:22:24,225 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/livechat_button/open/close persisted channel"
+2026-12-01 20:22:24,651 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/livechat_button/livechat not available"
+2026-12-01 20:22:24,720 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/livechat_button/clicking on notification opens the chat"
+2026-12-01 20:22:24,814 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/livechat_button/can start a new live chat when acting as an agent in active live chats"
+2026-12-01 20:22:24,965 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@im_livechat/embed/livechat_button" ended (passed: 5 / time: 866 ms)
+2026-12-01 20:22:25,047 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [MEMINFO] @im_livechat/embed/livechat_button (after GC) - used: 65890821 - total: 171805533 - limit: 4395630592 - tests: 5
+2026-12-01 20:22:25,105 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/livechat_service/persisted session history"
+2026-12-01 20:22:25,265 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/livechat_service/previous operator prioritized"
+2026-12-01 20:22:25,402 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/livechat_service/Only necessary requests are made when creating a new chat"
+2026-12-01 20:22:25,720 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/livechat_service/do not create new thread when operator answers to visitor"
+2026-12-01 20:22:25,940 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/livechat_service/Only create one channel when posting multiple messages"
+2026-12-01 20:22:26,476 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/livechat_service/guest token channel is subscribed at start and unsubscribed at destroy"
+2026-12-01 20:22:26,575 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@im_livechat/embed/livechat_service" ended (passed: 6 / time: 1460 ms)
+2026-12-01 20:22:26,662 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [MEMINFO] @im_livechat/embed/livechat_service (after GC) - used: 76020098 - total: 178359422 - limit: 4395630592 - tests: 6
+2026-12-01 20:22:26,709 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/livechat_session/Session is reset after failing to persist the channel"
+2026-12-01 20:22:26,966 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/livechat_session/Fold state is saved"
+2026-12-01 20:22:27,332 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/livechat_session/Seen message is saved on the server"
+2026-12-01 20:22:27,768 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@im_livechat/embed/livechat_session" ended (passed: 3 / time: 1050 ms)
+2026-12-01 20:22:27,856 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [MEMINFO] @im_livechat/embed/livechat_session (after GC) - used: 72864861 - total: 176789885 - limit: 4395630592 - tests: 3
+2026-12-01 20:22:27,896 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/message_reactions/user custom live chat user name for message reactions"
+2026-12-01 20:22:28,142 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@im_livechat/embed/message_reactions" ended (passed: 1 / time: 237 ms)
+2026-12-01 20:22:28,200 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [MEMINFO] @im_livechat/embed/message_reactions (after GC) - used: 57088683 - total: 154782995 - limit: 4395630592 - tests: 1
+2026-12-01 20:22:28,237 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/suggestion/Visitor cannot use @ mentions in livechat"
+2026-12-01 20:22:28,374 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@im_livechat/embed/suggestion" ended (passed: 1 / time: 127 ms)
+2026-12-01 20:22:28,440 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [MEMINFO] @im_livechat/embed/suggestion (after GC) - used: 60154933 - total: 137743673 - limit: 4395630592 - tests: 1
+2026-12-01 20:22:28,471 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/transcript_sender/send"
+2026-12-01 20:22:28,926 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/transcript_sender/send failed"
+2026-12-01 20:22:29,352 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@im_livechat/embed/transcript_sender" ended (passed: 2 / time: 873 ms)
+2026-12-01 20:22:29,421 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [MEMINFO] @im_livechat/embed/transcript_sender (after GC) - used: 69720001 - total: 153212449 - limit: 4395630592 - tests: 2
+2026-12-01 20:22:29,456 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/unread_messages/new message from operator displays unread counter"
+2026-12-01 20:22:29,658 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/unread_messages/focus on unread livechat marks it as read"
+2026-12-01 20:22:30,094 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@im_livechat/embed/unread_messages/new message from operator is automatically translated"
+2026-12-01 20:22:30,284 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@im_livechat/embed/unread_messages" ended (passed: 3 / time: 818 ms)
+2026-12-01 20:22:30,355 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [MEMINFO] @im_livechat/embed/unread_messages (after GC) - used: 68826337 - total: 157406809 - limit: 4395630592 - tests: 3
+2026-12-01 20:22:30,373 33268 INFO crm_rerun_e21b802 odoo.http.server: 127.0.0.1 zGzLM-3C - [01/Dec/2026 20:22:30] "POST /web/dataset/call_kw/ir.module.module.dependency/all_dependencies#ir.module.module.dependency.all_dependencies HTTP/1.1" 200 3406 13 0.005 0.01 rw
+2026-12-01 20:22:30,430 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Running test "@test_discuss_full/embed/livechat_button/open/close persisted channel"
+2026-12-01 20:22:30,951 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@test_discuss_full/embed/livechat_button" ended (passed: 1 / time: 508 ms)
+2026-12-01 20:22:31,025 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [MEMINFO] @test_discuss_full/embed/livechat_button (after GC) - used: 72514512 - total: 154806660 - limit: 4395630592 - tests: 1
+2026-12-01 20:22:31,073 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [MEMINFO] tests done (after GC) - used: 61126536 - total: 153733696 - limit: 4395630592
+2026-12-01 20:22:31,075 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@im_livechat" ended (passed: 43 / time: 14127 ms)
+2026-12-01 20:22:31,075 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] "@test_discuss_full" ended (passed: 1 / time: 508 ms)
+2026-12-01 20:22:31,075 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Passed 44 tests (311 assertions, total time: 00:00:16)
+2026-12-01 20:22:31,075 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: [HOOT] Test suite succeeded
+2026-12-01 20:22:31,197 33268 INFO crm_rerun_e21b802 odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-12-01 20:22:31,198 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat.browser: heap 44586320 (allocated 45518848)
+2026-12-01 20:22:31,300 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Closing chrome headless with pid 33284
+2026-12-01 20:22:31,300 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Closing websocket connection
+2026-12-01 20:22:31,301 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Terminating chrome headless with pid 33284
+2026-12-01 20:22:31,466 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Chrome Log in: /tmp/rerun-e21b802-tools/screenshots/crm_rerun_e21b802/chrome_logs/chrome_log_20261201_202231_466166_test_external_livechat.txt
+2026-12-01 20:22:31,466 33268 INFO crm_rerun_e21b802 odoo.addons.im_livechat.tests.test_js.ExternalTestSuite.test_external_livechat: Removing chrome user profile "/tmp/tmpfgxp18rb_chrome_odoo"
+2026-12-01 20:22:31,484 33268 INFO crm_rerun_e21b802 odoo.addons.base.models.ir_attachment: filestore gc 3 checked, 0 removed
+2026-12-01 20:22:31,485 33268 INFO crm_rerun_e21b802 odoo.service.server: 1 post-tests in 21.85s, 1509 queries
+2026-12-01 20:22:31,485 33268 INFO crm_rerun_e21b802 odoo.tests.stats: im_livechat: 3 tests 18.92s 934 queries
+2026-12-01 20:22:31,485 33268 INFO crm_rerun_e21b802 odoo.tests.result: 0 failed, 0 error(s) of 1 tests when loading database 'crm_rerun_e21b802'
+2026-12-01 20:22:31,486 33268 INFO crm_rerun_e21b802 odoo.service.server.ThreadedServer: Initiating shutdown
+2026-12-01 20:22:31,486 33268 INFO crm_rerun_e21b802 odoo.service.server.ThreadedServer: Hit CTRL-C again or send a second signal to force the shutdown.
+2026-12-01 20:22:31,486 33268 INFO crm_rerun_e21b802 odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-12-01 20:22:31,587 33268 INFO crm_rerun_e21b802 odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 2 connections 

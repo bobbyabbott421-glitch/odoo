@@ -1,0 +1,536 @@
+odoo.addons.test_crm_full.tests.test_performance.TestCrmPerformance.test_lead_create_batch_mixed (login='user_sales_leads')  [nonstandard.log:3096]
+FAIL: Subtest TestCrmPerformance.test_lead_create_batch_mixed (login='user_sales_leads')
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3092, in with_users
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/odoo/tests/common.py", line 3128, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_crm_full/tests/test_performance.py", line 47, in test_lead_create_batch_mixed
+    with freeze_time(self.reference_now), self.assertQueryCount(user_sales_leads=192):  # tcf 191
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/workspace/odoo/odoo/tests/common.py", line 913, in assertQueryCount
+    self.fail(msg % (login, count, expected, funcname, filename, linenum))
+AssertionError: Query count more than expected for user user_sales_leads: 194 > 192 in test_lead_create_batch_mixed at test_crm_full/tests/test_performance.py:47
+
+odoo.addons.test_crm_full.tests.test_performance.TestCrmPerformance.test_lead_create_form_address (login='user_sales_leads')  [nonstandard.log:3114]
+FAIL: Subtest TestCrmPerformance.test_lead_create_form_address (login='user_sales_leads')
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3092, in with_users
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/odoo/tests/common.py", line 3123, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_crm_full/tests/test_performance.py", line 77, in test_lead_create_form_address
+    lead_form.country_id = country_be
+    ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tests/form.py", line 364, in __setattr__
+    self[field_name] = value
+    ~~~~^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tests/form.py", line 372, in __setitem__
+    assert not self._get_modifier(field_name, 'invisible'), f"can't write on invisible field {field_name!r}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: can't write on invisible field 'country_id'
+
+odoo.addons.test_crm_full.tests.test_performance.TestCrmPerformance.test_lead_create_single_partner (login='user_sales_leads')  [nonstandard.log:3139]
+FAIL: Subtest TestCrmPerformance.test_lead_create_single_partner (login='user_sales_leads')
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3092, in with_users
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/odoo/tests/common.py", line 3128, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_crm_full/tests/test_performance.py", line 126, in test_lead_create_single_partner
+    with freeze_time(self.reference_now), self.assertQueryCount(user_sales_leads=30):  # tcf 29
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/workspace/odoo/odoo/tests/common.py", line 913, in assertQueryCount
+    self.fail(msg % (login, count, expected, funcname, filename, linenum))
+AssertionError: Query count more than expected for user user_sales_leads: 31 > 30 in test_lead_create_single_partner at test_crm_full/tests/test_performance.py:126
+
+odoo.addons.test_event_full.tests.test_performance.TestEventPerformance.test_event_create_single_notype (login='event_user')  [nonstandard.log:3174]
+FAIL: Subtest TestEventPerformance.test_event_create_single_notype (login='event_user')
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3092, in with_users
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/odoo/tests/common.py", line 3128, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_event_full/tests/test_performance.py", line 173, in test_event_create_single_notype
+    with freeze_time(self.reference_now), self.assertQueryCount(event_user=31):  # tef 31
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/workspace/odoo/odoo/tests/common.py", line 913, in assertQueryCount
+    self.fail(msg % (login, count, expected, funcname, filename, linenum))
+AssertionError: Query count more than expected for user event_user: 52 > 31 in test_event_create_single_notype at test_event_full/tests/test_performance.py:173
+
+odoo.addons.test_event_full.tests.test_performance.TestEventPerformance.test_event_create_single_wtype (login='event_user')  [nonstandard.log:3193]
+FAIL: Subtest TestEventPerformance.test_event_create_single_wtype (login='event_user')
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3092, in with_users
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/odoo/tests/common.py", line 3128, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_event_full/tests/test_performance.py", line 201, in test_event_create_single_wtype
+    with freeze_time(self.reference_now), self.assertQueryCount(event_user=52):  # tef 52
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/workspace/odoo/odoo/tests/common.py", line 913, in assertQueryCount
+    self.fail(msg % (login, count, expected, funcname, filename, linenum))
+AssertionError: Query count more than expected for user event_user: 64 > 52 in test_event_create_single_wtype at test_event_full/tests/test_performance.py:201
+
+odoo.addons.test_event_full.tests.test_performance.TestRegistrationPerformance.test_registration_create_form_customer (login='event_user')  [nonstandard.log:3222]
+ERROR: Subtest TestRegistrationPerformance.test_registration_create_form_customer (login='event_user')
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tools/safe_eval/evaluation.py", line 431, in safe_eval
+    return unsafe_eval(c, globals_dict, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "", line 1, in <module>
+NameError: name 'true' is not defined. Did you mean: 'True'?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3092, in with_users
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/odoo/tests/common.py", line 3123, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_event_full/tests/test_performance.py", line 308, in test_registration_create_form_customer
+    with Form(self.env['event.registration']) as reg_form:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tests/form.py", line 437, in __exit__
+    self.save()
+  File "/workspace/odoo/odoo/tests/form.py", line 451, in save
+    values = self._get_save_values()
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tests/form.py", line 478, in _get_save_values
+    return self._get_values('save')
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tests/form.py", line 523, in _get_values
+    if mode == 'save' and self._get_modifier(field_name, 'readonly', view=view, vals=modifiers_values):
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tests/form.py", line 399, in _get_modifier
+    return bool(safe_eval(expr, eval_context))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tools/safe_eval/evaluation.py", line 437, in safe_eval
+    raise ValueError('%r while evaluating\n%r' % (e, expr))
+ValueError: NameError("name 'true' is not defined") while evaluating
+'true'
+
+odoo.addons.test_event_full.tests.test_performance.TestRegistrationPerformance.test_registration_create_form_partner (login='event_user')  [nonstandard.log:3261]
+ERROR: Subtest TestRegistrationPerformance.test_registration_create_form_partner (login='event_user')
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tools/safe_eval/evaluation.py", line 431, in safe_eval
+    return unsafe_eval(c, globals_dict, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "", line 1, in <module>
+NameError: name 'true' is not defined. Did you mean: 'True'?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3092, in with_users
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/odoo/tests/common.py", line 3123, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_event_full/tests/test_performance.py", line 323, in test_registration_create_form_partner
+    with Form(self.env['event.registration']) as reg_form:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tests/form.py", line 437, in __exit__
+    self.save()
+  File "/workspace/odoo/odoo/tests/form.py", line 451, in save
+    values = self._get_save_values()
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tests/form.py", line 478, in _get_save_values
+    return self._get_values('save')
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tests/form.py", line 523, in _get_values
+    if mode == 'save' and self._get_modifier(field_name, 'readonly', view=view, vals=modifiers_values):
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tests/form.py", line 399, in _get_modifier
+    return bool(safe_eval(expr, eval_context))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tools/safe_eval/evaluation.py", line 437, in safe_eval
+    raise ValueError('%r while evaluating\n%r' % (e, expr))
+ValueError: NameError("name 'true' is not defined") while evaluating
+'true'
+
+odoo.addons.test_event_full.tests.test_performance.TestRegistrationPerformance.test_registration_create_form_partner_nolead (login='event_user')  [nonstandard.log:3300]
+ERROR: Subtest TestRegistrationPerformance.test_registration_create_form_partner_nolead (login='event_user')
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tools/safe_eval/evaluation.py", line 431, in safe_eval
+    return unsafe_eval(c, globals_dict, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "", line 1, in <module>
+NameError: name 'true' is not defined. Did you mean: 'True'?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3092, in with_users
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/odoo/tests/common.py", line 3123, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_event_full/tests/test_performance.py", line 336, in test_registration_create_form_partner_nolead
+    with Form(self.env['event.registration'].with_context(event_lead_rule_skip=True)) as reg_form:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tests/form.py", line 437, in __exit__
+    self.save()
+  File "/workspace/odoo/odoo/tests/form.py", line 451, in save
+    values = self._get_save_values()
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tests/form.py", line 478, in _get_save_values
+    return self._get_values('save')
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tests/form.py", line 523, in _get_values
+    if mode == 'save' and self._get_modifier(field_name, 'readonly', view=view, vals=modifiers_values):
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tests/form.py", line 399, in _get_modifier
+    return bool(safe_eval(expr, eval_context))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/odoo/odoo/tools/safe_eval/evaluation.py", line 437, in safe_eval
+    raise ValueError('%r while evaluating\n%r' % (e, expr))
+ValueError: NameError("name 'true' is not defined") while evaluating
+'true'
+
+odoo.addons.test_event_full.tests.test_performance.TestRegistrationPerformance.test_registration_create_single_customer (login='event_user')  [nonstandard.log:3339]
+FAIL: Subtest TestRegistrationPerformance.test_registration_create_single_customer (login='event_user')
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3092, in with_users
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/odoo/tests/common.py", line 3128, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_event_full/tests/test_performance.py", line 348, in test_registration_create_single_customer
+    with freeze_time(self.reference_now), self.assertQueryCount(event_user=122):  # tef 118 / com 120
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/workspace/odoo/odoo/tests/common.py", line 913, in assertQueryCount
+    self.fail(msg % (login, count, expected, funcname, filename, linenum))
+AssertionError: Query count more than expected for user event_user: 137 > 122 in test_registration_create_single_customer at test_event_full/tests/test_performance.py:348
+
+odoo.addons.test_event_full.tests.test_performance.TestRegistrationPerformance.test_registration_create_single_partner (login='event_user')  [nonstandard.log:3356]
+FAIL: Subtest TestRegistrationPerformance.test_registration_create_single_partner (login='event_user')
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3092, in with_users
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/odoo/tests/common.py", line 3128, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_event_full/tests/test_performance.py", line 362, in test_registration_create_single_partner
+    with freeze_time(self.reference_now), self.assertQueryCount(event_user=121):  # tef 117 / com 120
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/workspace/odoo/odoo/tests/common.py", line 913, in assertQueryCount
+    self.fail(msg % (login, count, expected, funcname, filename, linenum))
+AssertionError: Query count more than expected for user event_user: 143 > 121 in test_registration_create_single_partner at test_event_full/tests/test_performance.py:362
+
+odoo.addons.test_event_full.tests.test_performance.TestRegistrationPerformance.test_registration_create_single_partner_nolead (login='event_user')  [nonstandard.log:3373]
+FAIL: Subtest TestRegistrationPerformance.test_registration_create_single_partner_nolead (login='event_user')
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3092, in with_users
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/odoo/tests/common.py", line 3128, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_event_full/tests/test_performance.py", line 377, in test_registration_create_single_partner_nolead
+    with freeze_time(self.reference_now), self.assertQueryCount(event_user=39):  # tef 38 / com 38
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/workspace/odoo/odoo/tests/common.py", line 913, in assertQueryCount
+    self.fail(msg % (login, count, expected, funcname, filename, linenum))
+AssertionError: Query count more than expected for user event_user: 51 > 39 in test_registration_create_single_partner_nolead at test_event_full/tests/test_performance.py:377
+
+odoo.addons.test_event_full.tests.test_performance.TestRegistrationPerformance.test_registration_create_single_website (login='event_user')  [nonstandard.log:3390]
+FAIL: Subtest TestRegistrationPerformance.test_registration_create_single_website (login='event_user')
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3092, in with_users
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/odoo/tests/common.py", line 3128, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_event_full/tests/test_performance.py", line 392, in test_registration_create_single_website
+    with freeze_time(self.reference_now), self.assertQueryCount(event_user=126):  # tef 122 / com 124
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/workspace/odoo/odoo/tests/common.py", line 913, in assertQueryCount
+    self.fail(msg % (login, count, expected, funcname, filename, linenum))
+AssertionError: Query count more than expected for user event_user: 144 > 126 in test_registration_create_single_website at test_event_full/tests/test_performance.py:392
+
+odoo.addons.test_event_full.tests.test_performance.TestOnlineEventPerformance.test_event_page_event_manager (<subtest>)  [nonstandard.log:3427]
+FAIL: Subtest TestOnlineEventPerformance.test_event_page_event_manager (<subtest>)
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3128, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_event_full/tests/test_performance.py", line 440, in test_event_page_event_manager
+    with self.assertQueryCount(default=35):  # tef 34
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/workspace/odoo/odoo/tests/common.py", line 913, in assertQueryCount
+    self.fail(msg % (login, count, expected, funcname, filename, linenum))
+AssertionError: Query count more than expected for user __system__: 40 > 35 in test_event_page_event_manager at test_event_full/tests/test_performance.py:440
+
+odoo.addons.test_event_full.tests.test_performance.TestOnlineEventPerformance.test_event_page_public (<subtest>)  [nonstandard.log:3449]
+FAIL: Subtest TestOnlineEventPerformance.test_event_page_public (<subtest>)
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3128, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_event_full/tests/test_performance.py", line 448, in test_event_page_public
+    with self.assertQueryCount(default=25):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/workspace/odoo/odoo/tests/common.py", line 913, in assertQueryCount
+    self.fail(msg % (login, count, expected, funcname, filename, linenum))
+AssertionError: Query count more than expected for user __system__: 36 > 25 in test_event_page_public at test_event_full/tests/test_performance.py:448
+
+odoo.addons.test_event_full.tests.test_performance.TestOnlineEventPerformance.test_events_browse_event_manager (<subtest>)  [nonstandard.log:3469]
+FAIL: Subtest TestOnlineEventPerformance.test_events_browse_event_manager (<subtest>)
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3128, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_event_full/tests/test_performance.py", line 456, in test_events_browse_event_manager
+    with self.assertQueryCount(default=43):  # tef 42
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/workspace/odoo/odoo/tests/common.py", line 913, in assertQueryCount
+    self.fail(msg % (login, count, expected, funcname, filename, linenum))
+AssertionError: Query count more than expected for user __system__: 45 > 43 in test_events_browse_event_manager at test_event_full/tests/test_performance.py:456
+
+odoo.addons.test_event_full.tests.test_performance.TestOnlineEventPerformance.test_events_browse_public (<subtest>)  [nonstandard.log:3487]
+FAIL: Subtest TestOnlineEventPerformance.test_events_browse_public (<subtest>)
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3128, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_event_full/tests/test_performance.py", line 464, in test_events_browse_public
+    with self.assertQueryCount(default=39):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/workspace/odoo/odoo/tests/common.py", line 913, in assertQueryCount
+    self.fail(msg % (login, count, expected, funcname, filename, linenum))
+AssertionError: Query count more than expected for user __system__: 40 > 39 in test_events_browse_public at test_event_full/tests/test_performance.py:464
+
+odoo.addons.test_event_full.tests.test_performance.TestOnlineEventPerformance.test_register_public  [nonstandard.log:3623]
+FAIL: TestOnlineEventPerformance.test_register_public
+Traceback (most recent call last):
+  File "/workspace/odoo/odoo/tests/common.py", line 3123, in warmup
+    func(self, *args, **kwargs)
+  File "/workspace/odoo/addons/test_event_full/tests/test_performance.py", line 473, in test_register_public
+    self.start_tour(
+  File "/workspace/odoo/odoo/tests/common.py", line 3015, in start_tour
+    self.browser_js(url_path=url_path, code=code, ready=ready, timeout=timeout, success_signal="tour succeeded", **kwargs)
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: FAILED: [11/23] Tour wevent_performance_register → Step Fill the text content of the 'Question3' for the third ticket (trigger: textarea[name*="text_box"]).
+HootInteractionError: cannot call `edit()`: target should be editable
+    at edit (http://127.0.0.1:17872/web/assets/1/6e80696/web.__assets_tests_call__.min.js:457:181)
+    at Object.edit (http://127.0.0.1:17872/web/assets/1/6e80696/web.__assets_tests_call__.min.js:574:395)
+    at TourHelpers.edit (http://127.0.0.1:17872/web/assets/1/6e80696/web.__assets_tests_call__.min.js:653:569)
+    at async TourStepAutomatic.doAction (http://127.0.0.1:17872/web/assets/1/6e80696/web.__assets_tests_call__.min.js:639:325)
+    at async action (http://127.0.0.1:17872/web/assets/1/6e80696/web.__assets_tests_call__.min.js:690:1)
+    at async performAction (http://127.0.0.1:17872/web/assets/1/14eb585/web.assets_frontend_lazy.min.js:3891:12)
+    at async executeStep (http://127.0.0.1:17872/web/assets/1/14eb585/web.assets_frontend_lazy.min.js:3901:189)
+    at async Macro.advance (http://127.0.0.1:17872/web/assets/1/14eb585/web.assets_frontend_lazy.min.js:3901:472)
+    at async Macro.advance (http://127.0.0.1:17872/web/assets/1/14eb585/web.assets_frontend_lazy.min.js:3902:21)
+    at async Macro.advance (http://127.0.0.1:17872/web/assets/1/14eb585/web.assets_frontend_lazy.min.js:3902:21)
+
+odoo.addons.web.tests.test_assets.TestAssetsGenerateTime.test_assets_generate_time  [nonstandard.log:3662]
+FAIL: TestAssetsGenerateTime.test_assets_generate_time
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_assets.py", line 97, in test_assets_generate_time
+    self.assertLess(duration, threshold, "Bundle %r took more than %s sec" % (bundle, threshold))
+AssertionError: 2.467010974884033 not less than 2 : Bundle 'mass_mailing.assets_inside_builder_iframe.css' took more than 2 sec
+
+odoo.addons.web.tests.test_click_everywhere.TestMenusAdmin.test_01_click_everywhere_as_admin (app='Invoicing')  [nonstandard.log:9188]
+FAIL: Subtest TestMenusAdmin.test_01_click_everywhere_as_admin (app='Invoicing')
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_click_everywhere.py", line 34, in test_01_click_everywhere_as_admin
+    self.browser_js("/odoo", "odoo.loader.modules.get('@web/webclient/clickbot/clickbot_loader').startClickEverywhere({ xmlId: '%s', logger: true });" % menus[app_id]['xmlid'], "odoo.isReady === true", login="admin", timeout=1200, success_signal="clickbot test succeeded")
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: Error found:
+ - Current testing app is Invoicing (account.menu_finance)
+ - Current testing menu is Journals (account.menu_action_account_journal_form)
+ - Current testing view is kanban
+The error is :
+Error dialog detected when waiting for clicking on kanban view's new button : <header class="modal-header"><h4 class="modal-title text-wrap text-break fs-3 flex-grow-1">Missing Action</h4><button type="button" class="btn-close position-sm-absolute top-0 end-0" title="Close" aria-label="Close" tabindex="-1" data-available-offline=""></button></header><main class="modal-body"><div role="alert"><p class="text-prewrap mb-0">The action “account_accountant.action_journal_create_wizard” does not exist.</p></div></main><footer class="modal-footer d-empty-none justify-content-around justify-content-md-start flex-wrap gap-2 w-100"><button class="btn btn-primary o-default-button" data-available-offline="">Close</button></footer>
+A RPC in error was detected, maybe it's related to the error dialog : {"data":{"id":820,"jsonrpc":"2.0","method":"call","params":{"action_id":"account_accountant.action_journal_create_wizard","context":{"lang":"en_US","tz":"Europe/Brussels","uid":2,"allowed_company_ids":[1]}}},"settings":{},"error":{"name":"RPC_ERROR","type":"server","code":0,"data":{"name":"odoo.addons.web.controllers.action.MissingActionError","message":"The action “account_accountant.action_journal_create_wizard” does not exist.","arguments":["The action “account_accountant.action_journal_create_wizard” does not exist."],"timestamp":1796152957,"context":{},"debug":"Traceback (most recent call last):\n  File \"/workspace/odoo/addons/web/controllers/action.py\", line 28, in load\n    action_id = int(action_id)\n                ^^^^^^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'account_accountant.action_journal_create_wizard'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/workspace/odoo/addons/web/controllers/action.py\", line 32, in load\n    action = request.env.ref(action_id)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/environments.py\", line 166, in ref\n    res_model, res_id = self['ir.model.data']._xmlid_to_res_model_res_id(\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/addons/base/models/ir_model.py\", line 2352, in _xmlid_to_res_model_res_id\n    return self._xmlid_lookup(xmlid)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/cache.py\", line 86, in lookup\n    return self.lookup(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/cache.py\", line 145, in lookup\n    value = self.method(*args, **kwargs)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/addons/base/models/ir_model.py\", line 2345, in _xmlid_lookup\n    raise ValueError('External ID not found in the system: %s' % xmlid)\nValueError: External ID not found in the system: account_accountant.action_journal_create_wizard\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/workspace/odoo/odoo/http/router.py\", line 420, in serve_db\n    return retrying(serve_func, env=request.env)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/http/retrying.py\", line 56, in retrying\n    result = func()\n             ^^^^^^\n  File \"/workspace/odoo/odoo/http/router.py\", line 593, in serve_ir_http\n    response = request.dispatcher.dispatch(rule.endpoint, args)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/http/dispatcher.py\", line 371, in dispatch\n    result = self.request.registry['ir.http']._dispatch(endpoint)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/addons/base/models/ir_http.py\", line 473, in _dispatch\n    result = endpoint(**request.params)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/http/routing_map.py\", line 218, in route_wrapper\n    result = endpoint(self, *args, **params_ok)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/addons/web/controllers/action.py\", line 39, in load\n    raise MissingActionError(_(\"The action “%s” does not exist.\", action_id)) from exc\nodoo.addons.web.controllers.action.MissingActionError: The action “account_accountant.action_journal_create_wizard” does not exist.\n"},"exceptionName":"odoo.addons.web.controllers.action.MissingActionError","message":"Odoo Server Error","errorEvent":{"isTrusted":true}}}
+
+odoo.addons.web.tests.test_click_everywhere.TestMenusAdmin.test_01_click_everywhere_as_admin (app='Project')  [nonstandard.log:10245]
+FAIL: Subtest TestMenusAdmin.test_01_click_everywhere_as_admin (app='Project')
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_click_everywhere.py", line 34, in test_01_click_everywhere_as_admin
+    self.browser_js("/odoo", "odoo.loader.modules.get('@web/webclient/clickbot/clickbot_loader').startClickEverywhere({ xmlId: '%s', logger: true });" % menus[app_id]['xmlid'], "odoo.isReady === true", login="admin", timeout=1200, success_signal="clickbot test succeeded")
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: Error found:
+ - Current testing app is Project (project.menu_main_pm)
+ - Current testing menu is Forecast Margins (sale_project_margin.analytic_projected_margins_menu_project)
+ - Current testing view is kanban
+The error is :
+Timeout when: clicking on open form view from kanban, it took more than 30 seconds to load
+Waiting for:
+ * stopCondition: ()=>document.querySelector(".o_form_view")!==null
+
+odoo.addons.web.tests.test_click_everywhere.TestMenusAdmin.test_01_click_everywhere_as_admin (app='Timesheets')  [nonstandard.log:10768]
+FAIL: Subtest TestMenusAdmin.test_01_click_everywhere_as_admin (app='Timesheets')
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_click_everywhere.py", line 34, in test_01_click_everywhere_as_admin
+    self.browser_js("/odoo", "odoo.loader.modules.get('@web/webclient/clickbot/clickbot_loader').startClickEverywhere({ xmlId: '%s', logger: true });" % menus[app_id]['xmlid'], "odoo.isReady === true", login="admin", timeout=1200, success_signal="clickbot test succeeded")
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: Error found:
+ - Current testing app is Timesheets (hr_timesheet.timesheet_menu_root)
+ - Current testing menu is By Employee (hr_timesheet.menu_hr_activity_analysis)
+ - Current testing view is list
+The error is :
+Timeout when: clicking on open form view from list, it took more than 30 seconds to load
+Waiting for:
+ * stopCondition: ()=>document.querySelector(".o_form_view")!==null||document.querySelector(".o_data_row.o_selected_row")!==null
+
+odoo.addons.web.tests.test_click_everywhere.TestMenusAdmin.test_01_click_everywhere_as_admin (app='Website')  [nonstandard.log:12018]
+FAIL: Subtest TestMenusAdmin.test_01_click_everywhere_as_admin (app='Website')
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_click_everywhere.py", line 34, in test_01_click_everywhere_as_admin
+    self.browser_js("/odoo", "odoo.loader.modules.get('@web/webclient/clickbot/clickbot_loader').startClickEverywhere({ xmlId: '%s', logger: true });" % menus[app_id]['xmlid'], "odoo.isReady === true", login="admin", timeout=1200, success_signal="clickbot test succeeded")
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: Error found:
+ - Current testing app is Website (website.menu_website_configuration)
+ - Current testing menu is Partners (website_crm_partner_assign.menu_partners_pages)
+ - Current testing view is list
+The error is :
+Timeout when: clicking on open form view from list, it took more than 30 seconds to load
+Waiting for:
+ * stopCondition: ()=>document.querySelector(".o_form_view")!==null||document.querySelector(".o_data_row.o_selected_row")!==null
+
+odoo.addons.web.tests.test_click_everywhere.TestMenusAdmin.test_01_click_everywhere_as_admin (app='Email Marketing')  [nonstandard.log:13085]
+FAIL: Subtest TestMenusAdmin.test_01_click_everywhere_as_admin (app='Email Marketing')
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_click_everywhere.py", line 34, in test_01_click_everywhere_as_admin
+    self.browser_js("/odoo", "odoo.loader.modules.get('@web/webclient/clickbot/clickbot_loader').startClickEverywhere({ xmlId: '%s', logger: true });" % menus[app_id]['xmlid'], "odoo.isReady === true", login="admin", timeout=1200, success_signal="clickbot test succeeded")
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: Error found:
+ - Current testing app is Email Marketing (mass_mailing.mass_mailing_menu_root)
+ - Current testing menu is Mailing Analysis (mass_mailing.mailing_menu_report_mailing)
+ - Current testing view is list
+The error is :
+Timeout when: clicking on open form view from list, it took more than 30 seconds to load
+Waiting for:
+ * stopCondition: ()=>document.querySelector(".o_form_view")!==null||document.querySelector(".o_data_row.o_selected_row")!==null
+
+odoo.addons.web.tests.test_click_everywhere.TestMenusAdmin.test_01_click_everywhere_as_admin (app='SMS Marketing')  [nonstandard.log:13366]
+FAIL: Subtest TestMenusAdmin.test_01_click_everywhere_as_admin (app='SMS Marketing')
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_click_everywhere.py", line 34, in test_01_click_everywhere_as_admin
+    self.browser_js("/odoo", "odoo.loader.modules.get('@web/webclient/clickbot/clickbot_loader').startClickEverywhere({ xmlId: '%s', logger: true });" % menus[app_id]['xmlid'], "odoo.isReady === true", login="admin", timeout=1200, success_signal="clickbot test succeeded")
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: Error found:
+ - Current testing app is SMS Marketing (mass_mailing_sms.mass_mailing_sms_menu_root)
+ - Current testing menu is Reporting (mass_mailing_sms.mass_mailing_sms_menu_reporting)
+ - Current testing view is list
+The error is :
+Timeout when: clicking on open form view from list, it took more than 30 seconds to load
+Waiting for:
+ * stopCondition: ()=>document.querySelector(".o_form_view")!==null||document.querySelector(".o_data_row.o_selected_row")!==null
+
+odoo.addons.web.tests.test_click_everywhere.TestMenusAdmin.test_01_click_everywhere_as_admin (app='Employees')  [nonstandard.log:18098]
+FAIL: Subtest TestMenusAdmin.test_01_click_everywhere_as_admin (app='Employees')
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_click_everywhere.py", line 34, in test_01_click_everywhere_as_admin
+    self.browser_js("/odoo", "odoo.loader.modules.get('@web/webclient/clickbot/clickbot_loader').startClickEverywhere({ xmlId: '%s', logger: true });" % menus[app_id]['xmlid'], "odoo.isReady === true", login="admin", timeout=1200, success_signal="clickbot test succeeded")
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: Error found:
+ - Current testing app is Employees (hr.menu_hr_root)
+ - Current testing menu is Certifications (hr_skills.hr_certification_menu)
+ - Current testing view is list
+The error is :
+No element "go back to list view (from record view)" found.
+
+odoo.addons.web.tests.test_click_everywhere.TestMenusAdmin.test_01_click_everywhere_as_admin (app='Attendances')  [nonstandard.log:18646]
+FAIL: Subtest TestMenusAdmin.test_01_click_everywhere_as_admin (app='Attendances')
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_click_everywhere.py", line 34, in test_01_click_everywhere_as_admin
+    self.browser_js("/odoo", "odoo.loader.modules.get('@web/webclient/clickbot/clickbot_loader').startClickEverywhere({ xmlId: '%s', logger: true });" % menus[app_id]['xmlid'], "odoo.isReady === true", login="admin", timeout=1200, success_signal="clickbot test succeeded")
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: Error found:
+ - Current testing app is Attendances (hr_attendance.menu_hr_attendance_root)
+ - Current testing menu is Employees (hr_attendance.menu_hr_attendance_employee)
+ - Current testing view is kanban
+The error is :
+Timeout when: clicking on open form view from kanban, it took more than 30 seconds to load
+Waiting for:
+ * stopCondition: ()=>document.querySelector(".o_form_view")!==null
+
+odoo.addons.web.tests.test_click_everywhere.TestMenusAdmin.test_01_click_everywhere_as_admin (app='Live Chat')  [nonstandard.log:20471]
+FAIL: Subtest TestMenusAdmin.test_01_click_everywhere_as_admin (app='Live Chat')
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_click_everywhere.py", line 34, in test_01_click_everywhere_as_admin
+    self.browser_js("/odoo", "odoo.loader.modules.get('@web/webclient/clickbot/clickbot_loader').startClickEverywhere({ xmlId: '%s', logger: true });" % menus[app_id]['xmlid'], "odoo.isReady === true", login="admin", timeout=1200, success_signal="clickbot test succeeded")
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: Error found:
+ - Current testing app is Live Chat (im_livechat.menu_livechat_root)
+ - Current testing menu is Sessions (im_livechat.menu_livechat_sessions)
+ - Current testing view is kanban
+The error is :
+No element "go back to kanban view (from record view)" found.
+
+odoo.addons.web.tests.test_click_everywhere.TestMenusDemo.test_01_click_everywhere_as_demo (app='Website')  [nonstandard.log:25284]
+FAIL: Subtest TestMenusDemo.test_01_click_everywhere_as_demo (app='Website')
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_click_everywhere.py", line 45, in test_01_click_everywhere_as_demo
+    self.browser_js("/odoo", "odoo.loader.modules.get('@web/webclient/clickbot/clickbot_loader').startClickEverywhere({ xmlId: '%s', logger: true });" % menus[app_id]['xmlid'], "odoo.isReady === true", login="demo", timeout=1200, success_signal="clickbot test succeeded")
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: Error found:
+ - Current testing app is Website (website.menu_website_configuration)
+ - Current testing menu is Blog Posts (website_blog.menu_blog_post_pages)
+ - Current testing view is list
+The error is :
+Timeout when: clicking on open form view from list, it took more than 30 seconds to load
+Waiting for:
+ * stopCondition: ()=>document.querySelector(".o_form_view")!==null||document.querySelector(".o_data_row.o_selected_row")!==null
+
+odoo.addons.web.tests.test_click_everywhere.TestMenusDemo.test_01_click_everywhere_as_demo (app='Time Off')  [nonstandard.log:28704]
+FAIL: Subtest TestMenusDemo.test_01_click_everywhere_as_demo (app='Time Off')
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_click_everywhere.py", line 45, in test_01_click_everywhere_as_demo
+    self.browser_js("/odoo", "odoo.loader.modules.get('@web/webclient/clickbot/clickbot_loader').startClickEverywhere({ xmlId: '%s', logger: true });" % menus[app_id]['xmlid'], "odoo.isReady === true", login="demo", timeout=1200, success_signal="clickbot test succeeded")
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: Error found:
+ - Current testing app is Time Off (hr_holidays.menu_hr_holidays_root)
+ - Current testing menu is Days Off (hr_holidays.hr_leave_menu_new_request)
+ - Current testing view is calendar
+ - Current testing filter is In Contract
+The error is :
+Error dialog detected when waiting for clicking on filter "In Contract" : <header class="modal-header"><h4 class="modal-title text-wrap text-break fs-3 flex-grow-1">Access Error</h4><button type="button" class="btn-close position-sm-absolute top-0 end-0" title="Close" aria-label="Close" tabindex="-1" data-available-offline=""></button></header><main class="modal-body"><div role="alert"><p class="text-prewrap mb-0">You do not have enough rights to access the field "contract_date_start" on Employee Contract (hr.version). Please contact your system administrator.
+
+Operation: read
+User: 5
+Groups: allowed for groups 'Employees / Officer: Manage all employees'</p></div></main><footer class="modal-footer d-empty-none justify-content-around justify-content-md-start flex-wrap gap-2 w-100"><button class="btn btn-primary o-default-button" data-available-offline="">Close</button></footer>
+A RPC in error was detected, maybe it's related to the error dialog : {"data":{"id":22,"jsonrpc":"2.0","method":"call","params":{"model":"hr.leave","method":"search_read","args":[],"kwargs":{"context":{"lang":"en_US","tz":"Europe/Brussels","uid":5,"allowed_company_ids":[1],"short_name":1},"domain":["&","&",["user_id","=",5],["employee_id.company_id","in",[1]],"&","|","&",["state","in",["confirm"]],"|",["employee_id.user_id","!=",5],"&",["employee_id.user_id","=",5],["employee_id.leave_manager_id","=",5],"&",["work_entry_type_id.support_document","=",true],["attachment_ids","=",false],"&",["state","=","confirm"],"&","|",["time_rule_id","!=",false],["time_rule_id","=",false],"&","&",["employee_id.contract_date_start","!=",false],["employee_id.contract_date_start","<=","today"],"|",["employee_id.contract_date_end","=",false],["employee_id.contract_date_end",">=","today"],"&",["request_date_hour_from","<=","2026-12-31 23:59:59"],"|",["request_date_hour_to",">=","2026-01-01 00:00:00"],["request_date_hour_from",">=","2026-01-01 00:00:00"],["state","!=","cancel"]],"fields":["display_name","request_date_hour_from","request_date_hour_to","color","work_entry_type_id","state","is_hatched","is_striked","work_entry_type_request_unit","request_date_from_period","request_date_to_period","state","validation_type","can_reschedule"]}}},"settings":{"silent":false,"cache":false},"error":{"name":"RPC_ERROR","type":"server","code":0,"data":{"name":"odoo.exceptions.AccessError","message":"You do not have enough rights to access the field \"contract_date_start\" on Employee Contract (hr.version). Please contact your system administrator.\n\nOperation: read\nUser: 5\nGroups: allowed for groups 'Employees / Officer: Manage all employees'","arguments":["You do not have enough rights to access the field \"contract_date_start\" on Employee Contract (hr.version). Please contact your system administrator.\n\nOperation: read\nUser: 5\nGroups: allowed for groups 'Employees / Officer: Manage all employees'"],"timestamp":1796154501,"context":{},"debug":"Traceback (most recent call last):\n  File \"/workspace/odoo/odoo/http/router.py\", line 420, in serve_db\n    return retrying(serve_func, env=request.env)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/http/retrying.py\", line 56, in retrying\n    result = func()\n             ^^^^^^\n  File \"/workspace/odoo/odoo/http/router.py\", line 593, in serve_ir_http\n    response = request.dispatcher.dispatch(rule.endpoint, args)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/http/dispatcher.py\", line 371, in dispatch\n    result = self.request.registry['ir.http']._dispatch(endpoint)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/addons/base/models/ir_http.py\", line 473, in _dispatch\n    result = endpoint(**request.params)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/http/routing_map.py\", line 218, in route_wrapper\n    result = endpoint(self, *args, **params_ok)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/addons/crm/controllers/dataset.py\", line 24, in call_kw\n    return super().call_kw(model, method, args, kwargs, path)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/http/routing_map.py\", line 218, in route_wrapper\n    result = endpoint(self, *args, **params_ok)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/addons/web/controllers/dataset.py\", line 32, in call_kw\n    return call_kw(request.env[model], method, args, kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/service/model.py\", line 59, in call_kw\n    result = method(recs, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/models.py\", line 5260, in search_read\n    records = self.search_fetch(domain or [], fields, offset=offset, limit=limit, order=order)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/models.py\", line 1477, in search_fetch\n    query = self._search(domain, offset=offset, limit=limit, order=order or self._order)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/models.py\", line 4900, in _search\n    domain = domain.optimize_full(self)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 475, in optimize_full\n    return self._optimize(model, OptimizationLevel.FULL)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 489, in _optimize\n    previous, domain = domain, domain._optimize_step(model, next_level)\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 673, in _optimize_step\n    children = self._flatten(child._optimize(model, level) for child in self.children)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 631, in _flatten\n    for child in children:\n                 ^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 673, in <genexpr>\n    children = self._flatten(child._optimize(model, level) for child in self.children)\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 489, in _optimize\n    previous, domain = domain, domain._optimize_step(model, next_level)\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 1027, in _optimize_step\n    domain = opt(self, model)\n             ^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 1473, in _optimize_any_domain_at_level\n    domain = domain._optimize(comodel, level)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 489, in _optimize\n    previous, domain = domain, domain._optimize_step(model, next_level)\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 673, in _optimize_step\n    children = self._flatten(child._optimize(model, level) for child in self.children)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 631, in _flatten\n    for child in children:\n                 ^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 673, in <genexpr>\n    children = self._flatten(child._optimize(model, level) for child in self.children)\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 489, in _optimize\n    previous, domain = domain, domain._optimize_step(model, next_level)\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 1014, in _optimize_step\n    domain = self._optimize_field_search_method(model)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 1064, in _optimize_field_search_method\n    query = comodel._search(value, bypass_access='!' in operator or field.bypass_search_access)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/models.py\", line 4905, in _search\n    query.add_where(domain._to_sql(query.table))\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/odoo/odoo/orm/domains.py\", line 1180, in _to_sql\n    model.check_field_access(field, 'read')\n  File \"/workspace/odoo/odoo/orm/models.py\", line 2790, in check_field_access\n    raise AccessError(error_msg)\nodoo.exceptions.AccessError: You do not have enough rights to access the field \"contract_date_start\" on Employee Contract (hr.version). Please contact your system administrator.\n\nOperation: read\nUser: 5\nGroups: allowed for groups 'Employees / Officer: Manage all employees'\n"},"exceptionName":"odoo.exceptions.AccessError","message":"Odoo Server Error","model":"hr.leave","errorEvent":{"isTrusted":true}}}
+
+odoo.addons.web.tests.test_click_everywhere.TestMenusDemo.test_01_click_everywhere_as_demo (app='Live Chat')  [nonstandard.log:28931]
+FAIL: Subtest TestMenusDemo.test_01_click_everywhere_as_demo (app='Live Chat')
+Traceback (most recent call last):
+  File "/workspace/odoo/addons/web/tests/test_click_everywhere.py", line 45, in test_01_click_everywhere_as_demo
+    self.browser_js("/odoo", "odoo.loader.modules.get('@web/webclient/clickbot/clickbot_loader').startClickEverywhere({ xmlId: '%s', logger: true });" % menus[app_id]['xmlid'], "odoo.isReady === true", login="demo", timeout=1200, success_signal="clickbot test succeeded")
+  File "/workspace/odoo/odoo/tests/common.py", line 2990, in browser_js
+    self.fail(str(error))
+AssertionError: Error found:
+ - Current testing app is Live Chat (im_livechat.menu_livechat_root)
+ - Current testing menu is Sessions (im_livechat.menu_livechat_sessions)
+ - Current testing view is kanban
+The error is :
+No element "go back to kanban view (from record view)" found.
+

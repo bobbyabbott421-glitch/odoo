@@ -1,0 +1,4 @@
+pg_ctl: another server might be running; trying to start server anyway
+waiting for server to start................ done
+server started
+/workspace/odoo-env/run:5432 - accepting connections

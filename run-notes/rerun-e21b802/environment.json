@@ -1,0 +1,12 @@
+{
+  "PATH": "/workspace/odoo-env/venv/bin:/workspace/odoo-env/system/usr/lib/postgresql/17/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+  "LD_LIBRARY_PATH": "/workspace/odoo-env/system/usr/lib/x86_64-linux-gnu",
+  "PGHOST": "/workspace/odoo-env/run",
+  "PGPORT": "5432",
+  "PGUSER": "odoo",
+  "TZ": "UTC",
+  "XDG_CONFIG_HOME": "/tmp/rerun-e21b802-tools/browser-config",
+  "XDG_CACHE_HOME": "/tmp/rerun-e21b802-tools/browser-cache",
+  "NO_PROXY": "localhost,127.0.0.1",
+  "no_proxy": "localhost,127.0.0.1"
+}

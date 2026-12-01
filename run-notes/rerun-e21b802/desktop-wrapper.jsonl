@@ -1,0 +1,1 @@
+{"id": "odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop", "result": "fail", "line": 20, "diagnostics": [9816], "baseline_source": "crm_baseline_desktop.jsonl", "baseline_result": "fail", "native_summary": ["1 failed, 0 error(s) of 1 tests when loading database 'crm_rerun_e21b802'"]}

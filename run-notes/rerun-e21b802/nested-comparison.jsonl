@@ -1,0 +1,291 @@
+{"suite": "standard", "id": "odoo.addons.crm.tests.test_crm_ui.TestUi.test_01_crm_tour#crm_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.crm.tests.test_crm_ui.TestUi.test_02_crm_tour_rainbowman#crm_rainbowman", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.crm.tests.test_crm_ui.TestUi.test_03_crm_tour_forecast#crm_forecast", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.crm.tests.test_crm_ui.TestUi.test_email_and_phone_propagation_edit_save#crm_email_and_phone_propagation_edit_save", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.crm.tests.test_sales_team_ui.TestUi.test_crm_team_members_mono_company#create_crm_team_tour", "invocation": 1, "baseline": "fail", "rerun": "fail"}
+{"suite": "standard", "id": "odoo.addons.crm_livechat.tests.test_chatbot_lead.CrmChatbotCase.test_create_lead_from_chatbot#crm_livechat.create_lead_from_chatbot", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.event_crm.tests.test_event_crm_http.TestEventCrmHttp.test_event_question_answers_lead_creation#event_question_answers_rule_creation_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_action.TestDiscussAction.test_go_back_to_thread_from_breadcrumbs#discuss_go_back_to_thread_from_breadcrumbs.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_action.TestDiscussAction.test_join_call_with_client_action#discuss_channel_call_action.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_discuss_channel_public_page_as_admin#discuss_channel_public_tour.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_discuss_channel_public_page_as_admin#discuss_channel_public_tour.js", "invocation": 2, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_discuss_channel_public_page_as_guest#discuss_channel_as_guest_tour.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_discuss_channel_public_page_as_guest#discuss_channel_public_tour.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_discuss_channel_public_page_as_internal#discuss_channel_public_tour.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_discuss_channel_public_page_as_internal#discuss_channel_public_tour.js", "invocation": 2, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_discuss_channel_public_page_as_portal#discuss_channel_public_tour.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_discuss_channel_public_page_as_portal#discuss_channel_public_tour.js", "invocation": 2, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_discuss_channel_public_page_call_public#discuss_channel_call_public_tour.js", "invocation": 1, "baseline": "fail", "rerun": "fail"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_mail_group_public_page_as_admin#discuss_channel_public_tour.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_mail_group_public_page_as_admin#discuss_channel_public_tour.js", "invocation": 2, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_mail_group_public_page_as_guest#discuss_channel_as_guest_tour.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_mail_group_public_page_as_guest#discuss_channel_public_tour.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_mail_group_public_page_as_internal#discuss_channel_public_tour.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_mail_group_public_page_as_internal#discuss_channel_public_tour.js", "invocation": 2, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_mail_group_public_page_as_portal#discuss_channel_public_tour.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_mail_group_public_page_as_portal#discuss_channel_public_tour.js", "invocation": 2, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_public_page_as_anonymous#public_page_as_anonymous_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_public_page_as_non_member#public_page_as_non_member_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_as_guest.TestMailPublicPage.test_sidebar_in_public_page#sidebar_in_public_page_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_channel_invite.TestDiscussChannelInvite.test_01_invite_by_email_flow#discuss.invite_by_email", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_mention_suggestions.TestDiscussMentionSuggestions.test_mention_suggestions_group_restricted_channel#discuss_mention_suggestions_group_restricted_channel.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_discuss_sub_channels.TestDiscussSubChannels.test_04_sub_channel_panel_search#test_discuss_sub_channel_search", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_load_messages.TestLoadMessages.test_01_mail_message_load_order_tour#mail_message_load_order_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_rtc.TestChannelRTC.test_70_call_invitation_ui#discuss_call_invitation.js", "invocation": 1, "baseline": "fail", "rerun": "fail"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_ui.TestUi.test_01_mail_tour#discuss_channel_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_ui.TestUi.test_02_mail_create_channel_no_mail_tour#discuss_channel_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_ui.TestUi.test_03_mail_discuss_configuration_tour#discuss_configuration_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_ui.TestUi.test_04_meeting_view_tour#discuss.meeting_view_public_tour", "invocation": 1, "baseline": "fail", "rerun": "fail"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_ui.TestUi.test_04_meeting_view_tour#discuss.meeting_view_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.discuss.test_ui.TestUi.test_05_can_create_channel_tour#can_create_channel_from_form_view", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.test_mail_activity.TestMailActivityChatter.test_mail_activity_date_format#mail_activity_date_format", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.test_mail_activity.TestMailActivityChatter.test_mail_activity_schedule_from_chatter#mail_activity_schedule_from_chatter", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.test_mail_composer.TestMailComposerUI.test_mail_composer_autosave_tour#mail/static/tests/tours/mail_composer_autosave_tour.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.test_mail_composer.TestMailComposerUI.test_mail_composer_test_tour#mail/static/tests/tours/mail_composer_test_tour.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.test_mail_composer.TestMailComposerUI.test_mail_html_composer_test_tour#mail/static/tests/tours/mail_html_composer_test_tour.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.test_mail_composer.TestMailComposerUI.test_send_attachment_without_body#create_thread_for_attachment_without_body", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.test_mail_poll.TestMailPoll.test_poll_ui#mail_poll_tour.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.test_mail_template.TestMailTemplateUI.test_mail_template_dynamic_field_tour#mail_template_dynamic_field_tour", "invocation": 1, "baseline": "fail", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile#mail/static/tests/tours/user_modify_own_profile_tour.js", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.test_discuss_full.tests.test_avatar_card_tour.TestAvatarCardTour.test_avatar_card_tour_multi_company#avatar_card_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.test_discuss_full.tests.test_avatar_card_tour.TestAvatarCardTour.test_avatar_card_tour_multi_company#avatar_card_tour", "invocation": 2, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.test_discuss_full.tests.test_avatar_card_tour.TestAvatarCardTour.test_avatar_card_tour_multi_company_no_hr_access#avatar_card_tour_no_hr_access", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.test_discuss_full.tests.test_im_livechat_portal.TestImLivechatPortal.test_chatbot_redirect_to_portal#chatbot_redirect_to_portal", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.test_discuss_full.tests.test_livechat_session_open.TestImLivechatSessions.test_livechat_session_open#im_livechat_session_open", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.test_event_full.tests.test_event_portal.TestEventPortal.test_portal_access#event_portal", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_internal_user_register#wevent_register", "invocation": 1, "baseline": "fail", "rerun": "fail"}
+{"suite": "standard", "id": "odoo.addons.test_event_full.tests.test_wevent_register.TestWEventRegister.test_register#wevent_register", "invocation": 1, "baseline": "fail", "rerun": "fail"}
+{"suite": "standard", "id": "odoo.addons.test_main_flows.tests.test_flow.TestUi.test_01_main_flow_tour#main_flow_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.test_main_flows.tests.test_flow.TestUi.test_company_access_error_redirect#test_company_access_error_redirect", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.test_main_flows.tests.test_flow.TestUi.test_company_switch_access_error#test_company_switch_access_error", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.test_main_flows.tests.test_flow.TestUi.test_company_switch_access_error_debug#test_company_switch_access_error", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.test_main_flows.tests.test_flow.TestUiMobile.test_01_main_flow_tour_mobile#main_flow_tour", "invocation": 1, "baseline": "fail", "rerun": "fail"}
+{"suite": "standard", "id": "odoo.addons.test_website_modules.tests.test_configurator.TestConfigurator.test_01_configurator_flow#configurator_flow", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_favorite.TestFavorite.test_favorite_management#test_favorite_management", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_health.TestCloc.test_cloc_user_space#test_cloc_user_space", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_login.TestUserSwitch.test_user_switch#test_user_switch", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_res_users.TestUserRoleGroupSync.test_extra_group_checkbox_drives_role_via_compute#role_sync_check_extra_group_and_save", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_res_users.TestUserRoleGroupSync.test_extra_group_checkbox_drives_role_via_compute#role_sync_reload_only", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_res_users.TestUserRoleGroupSync.test_extra_group_checkbox_drives_role_via_compute#role_sync_reload_only", "invocation": 2, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_res_users.TestUserRoleGroupSync.test_extra_group_checkbox_drives_role_via_compute#role_sync_uncheck_extra_group_and_save", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_res_users.TestUserRoleGroupSync.test_role_toggle_reload_relies_on_autosave#role_sync_set_light_no_save_then_reload", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_res_users.TestUserRoleGroupSync.test_role_toggle_reload_relies_on_autosave#role_sync_set_regular_no_save_then_reload", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_res_users.TestUserRoleGroupSync.test_role_toggle_with_intermediate_reload#role_sync_reload_only", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_res_users.TestUserRoleGroupSync.test_role_toggle_with_intermediate_reload#role_sync_reload_only", "invocation": 2, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_res_users.TestUserRoleGroupSync.test_role_toggle_with_intermediate_reload#role_sync_reload_only", "invocation": 3, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_res_users.TestUserRoleGroupSync.test_role_toggle_with_intermediate_reload#role_sync_set_light_and_save", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_res_users.TestUserRoleGroupSync.test_role_toggle_with_intermediate_reload#role_sync_set_regular_and_save", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_res_users.TestUserRoleGroupSync.test_role_toggle_with_intermediate_reload#role_sync_set_regular_and_save", "invocation": 2, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_res_users.TestUserRoleGroupSync.test_role_toggle_without_intermediate_reload#role_sync_regular_save_light_save_regular_save_no_reload", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_res_users.TestUserRoleGroupSync.test_role_toggle_without_intermediate_reload#role_sync_reload_only", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.web.tests.test_res_users.TestUserSettings.test_user_group_settings#test_user_group_settings", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.website_crm.tests.test_website_crm.TestWebsiteCrm.test_catch_logged_partner_info_tour#website_crm_catch_logged_partner_info_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.website_crm.tests.test_website_crm.TestWebsiteCrm.test_catch_logged_partner_info_tour#website_crm_pre_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.website_crm.tests.test_website_crm.TestWebsiteCrm.test_catch_logged_partner_info_tour#website_crm_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.website_crm.tests.test_website_crm.TestWebsiteCrm.test_form_properties#website_crm_form_properties", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.website_crm.tests.test_website_crm.TestWebsiteCrm.test_tour#website_crm_pre_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.website_crm.tests.test_website_crm.TestWebsiteCrm.test_tour#website_crm_tour", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.website_crm_partner_assign.tests.test_partner_assign.TestPublish.test_01_admin#test_can_publish_partner", "invocation": 1, "baseline": "fail", "rerun": "fail"}
+{"suite": "standard", "id": "odoo.addons.website_crm_partner_assign.tests.test_partner_assign.TestPublish.test_02_reditor_salesman#test_can_publish_partner", "invocation": 1, "baseline": "fail", "rerun": "fail"}
+{"suite": "standard", "id": "odoo.addons.website_crm_partner_assign.tests.test_partner_assign.TestPublish.test_03_reditor_not_salesman#test_cannot_publish_partner", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "standard", "id": "odoo.addons.website_crm_partner_assign.tests.test_partner_assign.TestPublish.test_04_not_reditor_salesman#test_can_publish_partner", "invocation": 1, "baseline": "fail", "rerun": "fail"}
+{"suite": "standard", "id": "odoo.addons.website_crm_partner_assign.tests.test_partner_assign.TestPublish.test_05_not_reditor_not_salesman#test_cannot_publish_partner", "invocation": 1, "baseline": "pass", "rerun": "pass"}
+{"suite": "nonstandard", "id": "odoo.addons.test_event_full.tests.test_performance.TestOnlineEventPerformance.test_register_public#wevent_performance_register", "invocation": 1, "baseline": "fail", "rerun": "fail"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/'expect' error handling", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/'expect' results contain the correct informations", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/DOM matchers/no elements found messages", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/DOM matchers/toBeChecked", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/DOM matchers/toHaveAttribute", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/DOM matchers/toHaveCount", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/DOM matchers/toHaveInnerHTML", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/DOM matchers/toHaveOuterHTML", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/DOM matchers/toHaveProperty", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/DOM matchers/toHaveStyle", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/DOM matchers/toHaveText", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/assertions are prevented after an error", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/makeExpect failing, without a test", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/makeExpect passing, without a test", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/makeExpect retains current values", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/makeExpect with a test", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/makeExpect with a test flagged with TODO", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/makeExpect with no assertions & no query events", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/makeExpect with no assertions & query events", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/makeExpect with unconsumed matchers", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/makeExpect with unverified steps", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/standard matchers/toBe", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/standard matchers/toBeCloseTo", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/standard matchers/toEqual", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/standard matchers/toMatch", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/standard matchers/toMatchObject", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/standard matchers/toThrow", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/standard matchers/verifyErrors", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/expect/standard matchers/verifySteps", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/runner/can define exclusive test tags", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/runner/can refuse standalone tests", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/runner/can register nested suites", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/runner/can register suites", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/runner/can register test tags", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/runner/can register tests", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/runner/should not have duplicate suites", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/suite/should describe its path in its name", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/suite/should have a hashed id", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/test/run is async and lazily formatted", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/test/should describe its path in its name", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/core/test/should have a hashed id", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/formatXml", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/getActiveElement", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/getActiveElement: shadow dom", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/getFocusableElements", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/getNextFocusableElement", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/getParentFrame", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/getPreviousFocusableElement", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/isDisplayed", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/isEditable", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/isFocusable", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/isInDom", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/isVisible", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/matchMedia", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/:contains with brackets", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/:contains with line return", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/:empty", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/:eq", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/:eq in the middle of a selector", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/:has(...):first", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/:iframe", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/:last", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/advanced use cases", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/combinator +", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/comma-separated :contains", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/comma-separated long selector: match first", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/comma-separated long selector: match second", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/comma-separated long selector: no match", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/custom pseudo-classes", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/invalid selectors", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/multiple + combinators", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/native selectors", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/not found messages", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/other regular :contains", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/query options", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/queryAllRects", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/queryAllTexts", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/queryOne", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/queryRect", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/queryRect with trimPadding", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/regular :contains", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/query/select :contains & :value", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/waitFor: add new element", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/waitFor: already in fixture", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/waitFor: rejects", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/waitForNone: DOM empty", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/waitForNone: delete elements", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/dom/waitForNone: rejects", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/auxclick", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/can trigger synthetic event handlers", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/clear", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/clear: email", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/clear: files", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/clear: number", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/click", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/click can be dispatched with pointer events prevented", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/click on common parent", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/click on disabled element", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/click on element allowing or disallowing pointer events", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/click on inert element", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/click on touch: a held drag suppresses the click on drop", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/click on touch: a held pointer suppresses the click", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/click on touch: slow listener does not suppress the click", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/click: iframe", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/compose shift, alt and control and a key", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/dblclick", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/drag & drop: draggable items", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/drag & drop: draggable items with dataTransfer items", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/drag & drop: draggable items with files", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/drag & drop: non-draggable items", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/drag & drop: touch environment", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/edit on empty value", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/edit on existing value", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/edit with dirty value and blur", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/edit with dirty value and confirm with enter", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/edit: iframe", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/fill: email", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/fill: number", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/fill: text", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/fill: text with previous value", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/form submissions are redirected to mocked fetch", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/hover", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/insert character updates selection", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/keyDown", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/leave", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/multiple keyDown should be flagged as repeated", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/pointerDown", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/press 'Backspace' on number input", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/press 'Enter' on form button", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/press 'Enter' on form input", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/press 'Enter' on form submit button", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/press 'Enter' on textarea", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/press 'Space' on checkbox input", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/press arrow keys on input", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/press key on number input", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/press key on text input", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/resize", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/scroll", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/select", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/setInputFiles: hidden input with label", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/setInputFiles: hidden input with programmatic click", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/setInputFiles: multiple files", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/setInputFiles: shadow root", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/setInputFiles: single file", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/setInputRange: basic case and events", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/setInputRange: out of min and max values", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/special keys modifiers: Mac", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/special keys modifiers: Windows", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/synthetic event handlers are not cleaned up between tests", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/events/triple click", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/time/advanceTime", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/time/runAllTimers", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/time/tick", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/time/waitUntil: already true", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/time/waitUntil: lazy", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot-dom/time/waitUntil: rejects", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot_utils/deepCopy", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot_utils/deepEqual", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot_utils/formatHumanReadable", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot_utils/formatTechnical", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot_utils/generateHash", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot_utils/isInstanceOf", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot_utils/isIterable", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot_utils/levenshtein", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot_utils/match", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot_utils/parseQuery & lookup", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot_utils/title", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/hoot_utils/toExplicitString", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/navigator/clipboard/read/write calls are resolved immediatly", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/navigator/maxTouchPoints", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/navigator/sendBeacon", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/navigator/vibrate", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/network/fetch JSON with blob URLs", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/network/fetch with internal URLs should return default value", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/network/fetch with internal URLs works without mocking fetch", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/network/fetch with mocked blob URLs", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/network/mock response with nested blobs", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/network/mock responses: array buffer", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/network/mock responses: blob", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/network/mock responses: bytes", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/network/mock responses: error handling after reading body", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/network/mock responses: formData", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/network/mock responses: json", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/network/mock responses: stream", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/network/mock responses: text", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/network/setup network values", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/network/values are reset between test", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/window/elementFromPoint and elementsFromPoint should be mocked", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/window/event listeners are properly removed: check", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/mock/window/event listeners are properly removed: setup", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/ui/hoot_technical_value/evaluation of unsafe value does not crash", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/ui/hoot_technical_value/technical value with objects", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/ui/hoot_technical_value/technical value with primitive values", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/ui/hoot_technical_value/technical value with special cases", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/ui/hoot_test_result/multiple test results: toHaveText", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/ui/hoot_test_result/test results: toBe and basic interactions", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/ui/hoot_test_result/test results: toEqual", "baseline": "pass", "rerun": "pass"}
+{"suite": "hoot-self", "id": "@hoot/ui/hoot_test_result/test results: toHaveCount", "baseline": "pass", "rerun": "pass"}
